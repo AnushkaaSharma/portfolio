@@ -58,17 +58,26 @@
 
     <!--Craft grid: Dribbble-style shots on coloured tiles, slight zoom on hover-->
     <section class="bg-accent-cream pb-20 lg:pb-28">
-        <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 border-t border-neutral-300 pt-12">
+        <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 border-t border-neutral-300 pt-8">
+            <!--Filter: toggles which cards are shown-->
+            <div class="craft-filter flex flex-wrap gap-3 mb-8" role="group" aria-label="Filter projects">
+                <button type="button" class="craft-filter-btn" data-filter="all" aria-pressed="true">All projects</button>
+                <button type="button" class="craft-filter-btn" data-filter="uiux" aria-pressed="false">UI/UX design</button>
+                <button type="button" class="craft-filter-btn" data-filter="logos" aria-pressed="false">Logos</button>
+                <button type="button" class="craft-filter-btn" data-filter="graphics" aria-pressed="false">Graphics</button>
+            </div>
+        </div>
+        <div id="craft-grid" class="lg:max-w-7xl lg:mx-auto mx-4 px-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
-            <!--Northfold Creative: Dribbble cover shot of the brand guidelines-->
-            <a href="northfold.html" class="craft-card" aria-label="Northfold Creative brand guidelines">
-                <div class="craft-thumb bg-[#00478F]">
-                    <img src="assets/craft/Northfold%20Creative/northfold-cover.webp" alt="Northfold Creative brand guidelines cover: nc logo, colour and logo pages, and a business card on blue" width="1600" height="1200" class="w-full h-full object-cover" />
+            <!--Northfold Creative: just the logo; opens the logo process page-->
+            <a href="northfold-logo.html" class="craft-card" data-category="logos" aria-label="Northfold Creative logo">
+                <div class="craft-thumb bg-[#00478F] flex items-center justify-center">
+                    <svg viewBox="0 0 145 88" class="w-[46%] h-auto text-[#FDF0D5]" role="img" aria-label="Northfold Creative logo: the letters n and c drawn as one line"><path fill="currentColor" d="M80 46C80 53.7974 82.9501 61.2755 88.2012 66.7891C93.4522 72.3025 100.574 75.4004 108 75.4004C115.426 75.4004 122.548 72.3025 127.799 66.7891C128.638 65.9076 129.418 64.9752 130.138 64H144.14C142.196 68.3025 139.552 72.2667 136.284 75.6982C128.783 83.5748 118.609 88 108 88C97.3913 88 87.2173 83.5748 79.7158 75.6982C72.2144 67.8217 68 57.1391 68 46C68 38.2026 65.0498 30.7245 59.7988 25.2109C54.5478 19.6975 47.426 16.5996 40 16.5996C32.574 16.5996 25.4522 19.6975 20.2012 25.2109C14.9502 30.7245 12 38.2026 12 46V88H0V16C9.62045e-05 10.0783 2.2864 4.57451 6.20508 0C7.45658 1.56874 8.52447 3.24079 9.38965 4.99316C11.1124 8.48272 11.9999 12.223 12 16V16.0098C19.4733 8.31695 29.5239 4 40 4C50.6087 4 60.7827 8.42523 68.2842 16.3018C75.7856 24.1783 80 34.8609 80 46Z"/><path fill="currentColor" d="M109.546 4C119.701 4.00006 129.44 8.42531 136.62 16.3018C139.748 19.7333 142.28 23.6974 144.141 28H130.736C130.048 27.0249 129.302 26.0923 128.498 25.2109C123.472 19.6975 116.654 16.5997 109.546 16.5996C102.438 16.5996 95.6201 19.6975 90.5938 25.2109C85.7245 30.5521 82.9215 37.7369 82.751 45.2695L82.7432 46C82.7432 38.121 80.7226 30.4716 77 23.8809C78.5403 21.1538 80.3702 18.607 82.4717 16.3018C89.6523 8.42531 99.3911 4.00002 109.546 4Z"/></svg>
                 </div>
             </a>
 
             <!--Stripe checkout theming-->
-            <a href="stripe.html" class="craft-card" aria-label="Stripe Checkout Theming study">
+            <a href="stripe.html" class="craft-card" data-category="uiux" aria-label="Stripe Checkout Theming study">
                 <div class="craft-thumb bg-stripe-bg flex items-center justify-center p-6">
                     <div class="w-full">
                         <img src="assets/stripe/checkout-branding-editor.png" alt="Stripe checkout theming study, branding editor concept" class="w-full h-auto rounded shadow-xl" />
@@ -77,14 +86,14 @@
             </a>
 
             <!--CSS Labs: pixel-art logo on a faint pixel grid-->
-            <div class="craft-card">
+            <div class="craft-card" data-category="logos">
                 <div class="craft-thumb bg-[#D3E7E4] flex items-center justify-center" style="background-image:linear-gradient(rgba(58,68,77,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(58,68,77,.07) 1px,transparent 1px);background-size:16px 16px">
                     <img src="assets/craft/CSS%20Labs%20Logo/csslabs.webp" alt="CSS Labs logo: the words CSS Labs over a pixel-art cookie" width="536" height="400" class="w-[62%] h-auto drop-shadow-xl" />
                 </div>
             </div>
 
             <!--Worldlink, FIFA World Cup 2022 microsite-->
-            <div class="craft-card">
+            <div class="craft-card" data-category="uiux">
                 <div class="craft-thumb bg-[#E3E6FA]">
                     <div class="absolute left-[7%] top-[9%] w-[78%] rounded-lg bg-white shadow-2xl overflow-hidden">
                         <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
@@ -101,7 +110,7 @@
             </div>
 
             <!--Webzenia agency landing page (Dribbble-style shot, same layout as Goodness)-->
-            <div class="craft-card">
+            <div class="craft-card" data-category="uiux">
                 <div class="craft-thumb bg-[#DCE4F7]">
                     <div class="absolute left-[7%] top-[9%] w-[78%] rounded-lg bg-white shadow-2xl overflow-hidden">
                         <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
@@ -119,7 +128,7 @@
             </div>
 
             <!--Goodness dog treats, product description page-->
-            <div class="craft-card">
+            <div class="craft-card" data-category="uiux">
                 <div class="craft-thumb bg-[#DCEFD8]">
                     <div class="absolute left-[7%] top-[9%] w-[78%] rounded-lg bg-white shadow-2xl overflow-hidden">
                         <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
@@ -136,7 +145,7 @@
             </div>
 
             <!--Asia Recruitment Nepal brochure: pages fanned like cards-->
-            <a href="arn.html" class="craft-card" aria-label="Asia Recruitment Nepal brochure">
+            <a href="arn.html" class="craft-card" data-category="graphics" aria-label="Asia Recruitment Nepal brochure">
                 <div class="craft-thumb bg-[#30323D]">
                     <div class="fan">
                         <img src="assets/craft/arn/p12.webp" alt="Brochure page: organizational chart" style="--r:-12deg;--x:-42%;--y:5%" />
@@ -147,7 +156,7 @@
             </a>
 
             <!--Instrumental series: illustrations for a friend's music videos-->
-            <a href="illustrations.html" class="craft-card" aria-label="Instrumental Series illustrations">
+            <a href="illustrations.html" class="craft-card" data-category="graphics" aria-label="Instrumental Series illustrations">
                 <div class="craft-thumb bg-wildfire-bg">
                     <img src="assets/craft/Illustrations/the-reason.webp" alt="Illustration of a pianist performing on a stage under spotlights" class="absolute left-[5%] top-[7%] w-[54%] h-auto rounded shadow-xl -rotate-3" />
                     <img src="assets/craft/Illustrations/second.webp" alt="Illustration of a couple talking at a table in a coffee shop" class="absolute right-[5%] top-[13%] w-[50%] h-auto rounded shadow-xl rotate-2" />
@@ -199,5 +208,18 @@
     </footer>
 
     <script>feather.replace()</script>
+    <script>
+        (function () {
+            var buttons = document.querySelectorAll('.craft-filter-btn');
+            var cards = document.querySelectorAll('#craft-grid .craft-card');
+            buttons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    var f = btn.dataset.filter;
+                    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+                    cards.forEach(function (c) { c.hidden = f !== 'all' && c.dataset.category !== f; });
+                });
+            });
+        })();
+    </script>
 </body>
 </html>

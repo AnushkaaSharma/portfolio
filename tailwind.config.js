@@ -52,6 +52,14 @@ module.exports = {
           '600': '#1D4ED8',
           'bg':  '#DBEAFE',
         },
+        well: {
+          'navy':   '#1A3246',
+          'sun':    '#F2B33D',
+          'butter': '#FBE7B5',
+          'mist':   '#DCE6EE',
+          'cream':  '#FBF7EE',
+          'slate':  '#4A5866',
+        },
         primary: {
           '400': '#F47A62',
           '500': '#ED644A',

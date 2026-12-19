@@ -237,6 +237,23 @@ section:hover .animate-marquee {
 	.page-loader .goo span { animation-duration: 4s; }
 }
 
+/* Craft filter: pill toggles above the grid */
+.craft-filter-btn {
+	border: 1px solid #333333;
+	border-radius: 9999px;
+	padding: 0.375rem 1.125rem;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
+	color: #333333;
+	background: transparent;
+	transition: background-color .25s, color .25s;
+}
+.craft-filter-btn:hover { background: #ECECEC; }
+.craft-filter-btn[aria-pressed="true"] { background: #333333; color: #FAF5EE; }
+.craft-filter-btn:focus-visible { outline: 2px solid #333333; outline-offset: 3px; }
+.craft-card[hidden] { display: none; }
+
 /* Craft grid: image-only cards, the whole shot zooms slightly on hover */
 .craft-card {
 	position: relative;

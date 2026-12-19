@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="main.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="  rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="../src/navbar.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <title>The Well, Brand Identity and Website · Anushka Sharma</title>
+    <meta name="description" content="Case study: a new identity, brand guidelines and first website for The Well, a community church in Sarnia, Ontario. Designed and built by Anushka Sharma." />
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="40c35507-fc8d-4646-afbe-b02a3686a571"></script>
+    <script defer src="js/analytics.js"></script>
+    <script>try{document.documentElement.classList.add(sessionStorage.getItem('seenLoader')?'no-loader':'is-loading')}catch(e){document.documentElement.classList.add('is-loading')}</script>
+    <script defer src="js/loader.js"></script>
+</head>
+<body class="font-body text-neutral-900 bg-neutral-100">
+
+    <!--Page loader-->
+    <div id="page-loader" class="page-loader" role="status" aria-label="Loading">
+        <div class="goo" aria-hidden="true"><span class="puddle"></span><span class="g1"></span><span class="g2"></span><span class="g3"></span></div>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="blur" /><feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" /></filter></svg>
+    </div>
+    <!--Navbar-->
+    <nav class="lg:max-w-4xl lg:mx-auto mx-4">
+        <div class="flex justify-between py-3">
+            <div>
+                <a href="index.html" class="text-4xl sm:text-h2 font-logo">A.</a>
+            </div>
+            <div class="py-3">
+                <ul class="flex">
+                    <li><a href="index.html" class="text-p text-neutral-700 font-regular mx-2 sm:mx-6" aria-current="page">Work</a></li>
+                    <li><a href="craft.html" class="text-p text-neutral-700 font-regular mx-2 sm:mx-6">Craft</a></li>
+                    <li><a href="about.html" class="text-p text-neutral-700 font-regular mx-2 sm:mx-6">About</a></li>
+                    <li><a href="assets/AnushkaSharmaResume.pdf" class="text-p text-neutral-700 font-regular mx-2 sm:mx-6">Resume</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Main-->
+    <main>
+        <!--Banner-->
+        <section class="bg-well-cream h-full">
+            <div class="grid mx-4 lg:max-w-4xl h-full lg:mx-auto my-auto grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="my-auto py-4">
+                    <p class="text-p font-semibold text-well-slate">The Well</p>
+                    <h2 class="text-h4 font-semibold py-2">A new name, a new identity and a first website for a church in Sarnia</h2>
+                    <p class="text-p text-neutral-700 py-2">
+                        A church in Sarnia, Ontario renamed itself The Well, and had nothing to
+                        show for the new name. No logo, no guidelines, no website. I designed all three:
+                        the logo, a 29-page brand guide and the site. Then I built the site and
+                        launched it in December 2026.
+                    </p>
+                    <a href="https://thewellsarnia.ca" class="cta-group group inline-flex items-center gap-2 mt-3 text-p font-semibold text-well-navy border-b-2 border-well-sun pb-0.5">
+                        Visit thewellsarnia.ca <span class="cta-arrow">&rarr;</span>
+                    </a>
+                </div>
+                <div class="my-10">
+                    <div class="rounded-lg bg-white shadow-2xl overflow-hidden">
+                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
+                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
+                        </div>
+                        <img src="./assets/thewell/home-hero.webp" width="1600" height="1000" class="w-full h-auto" alt="The Well home page: Welcome to The Well, with buttons to plan a visit or find community, over a carousel of photos" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--By the numbers-->
+        <section class="mt-16 mx-4 lg:max-w-4xl lg:mx-auto">
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-h4 font-semibold text-well-navy">5 &rarr; 1</p>
+                    <p class="font-light pt-1">logo directions shown to the church, combined into one mark</p>
+                </div>
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-h4 font-semibold text-well-navy">29</p>
+                    <p class="font-light pt-1">pages of brand guidelines, from the logo to letterhead</p>
+                </div>
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-h4 font-semibold text-well-navy">6 weeks</p>
+                    <p class="font-light pt-1">from the first requirements doc to a live site</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Project Overview-->
+        <section class="my-24 mx-4 lg:max-w-4xl lg:mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div>
+                    <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+                    <h6 class="text-p font-semibold pb-4">Overview</h6>
+                    <p class="text-p font-light">
+                        The Well is a community church on Blackwell Side Road in Sarnia, with roots in
+                        the Christian Reformed tradition. The rebrand meant starting from nothing: there
+                        was no old site to migrate and no content to carry over. The work ran from the
+                        brief to the brand to the build, with one person at the church giving feedback
+                        and approvals.
+                    </p>
+                </div>
+                <div>
+                    <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+                    <h6 class="text-p font-semibold pb-4">At a glance</h6>
+                    <ul class="text-p pl-4 font-light list-disc list-outside">
+                        <li class="pb-1"><span class="font-semibold">Role:</span> Brand designer, web designer and developer</li>
+                        <li class="pb-1"><span class="font-semibold">Client:</span> The Well, a community church in Sarnia, Ontario</li>
+                        <li class="pb-1"><span class="font-semibold">Scope:</span> Requirements, logo, brand guidelines, design system, website design and build</li>
+                        <li class="pb-1"><span class="font-semibold">Stack:</span> Next.js on Vercel, Sanity for content, Google Calendar for events</li>
+                        <li><span class="font-semibold">Status:</span> Live since December 2026, and I maintain it</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!--The Problem-->
+        <section class="my-24 lg:max-w-4xl mx-4 lg:mx-auto">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold pb-4">The brief</h6>
+            <p class="text-p font-light">
+                A new name is fragile. Members know the church by its old one, and newcomers searching
+                online find nothing under the new one. The Well needed a mark people would recognise
+                on a Sunday bulletin and on a phone screen, and a site that made the new name feel
+                settled.
+            </p>
+            <p class="text-p font-light pt-4">
+                The first thing I did was write down what the site was for. The church agreed on a
+                clear order: the main job is keeping current members informed about what's on, when,
+                and how to stay connected. Welcoming newcomers through a Plan a visit option came
+                second. The look should feel warm and youthful. And whatever I built, it would be
+                kept up to date by volunteers, not by an IT team.
+            </p>
+            <p class="text-p font-semibold pt-6">
+                How might we give a renamed church an identity people recognise, and a website its
+                volunteers can keep current without touching code?
+            </p>
+        </section>
+
+        <!--Logo-->
+        <section class="my-24 lg:max-w-4xl mx-4 lg:mx-auto">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold pb-4">The logo: five ways to draw a well</h6>
+            <p class="text-p font-light">
+                The name comes from John 4, where Jesus meets a woman at a well and treats her with
+                dignity. A well is a place of inclusion, not exclusion. Every direction I showed the
+                church started from that image: a well as a place where a community gathers, draws
+                what it needs, and makes room for others.
+            </p>
+            <p class="text-p font-light pt-4">
+                I presented five marks side by side, each in full colour and reversed on navy, with
+                the site header, a business card and favicon sizes, so the church judged them where
+                they'd actually live and not as drawings on a blank page.
+            </p>
+            <div class="mt-8">
+                <img class="w-full drop-shadow-xl rounded-lg" src="./assets/thewell/logo-directions.webp" width="1600" height="1236" loading="lazy" alt="Five logo directions side by side, light and on navy: the circular well, waves meet the arch, stones and waves, one line one stone, and cupped hands" />
+                <p class="text-sm font-light text-neutral-700 pt-2 text-center">The five directions together, from the logo review sent to the church.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-12 items-center">
+                <div class="rounded-lg bg-well-cream border border-neutral-300 flex items-center justify-center p-10">
+                    <img src="./assets/thewell/the-well-primary-full-colour-light.svg" class="w-2/3 h-auto" loading="lazy" alt="The Well primary logo: an arch with a gold keystone and a cross above gold waves, over the words The Well, A Community Church" />
+                </div>
+                <div>
+                    <p class="text-well-navy font-semibold">The final mark</p>
+                    <p class="text-p font-light pt-2">
+                        The final logo brings the strongest ideas together. The arch is the well. The
+                        gold keystone is the bucket that draws from it. A cross stands at its heart,
+                        and the waves are living water that never runs dry. It's drawn from circles
+                        and the golden ratio, and comes in three versions: stacked, side by side, and
+                        the mark on its own for avatars and favicons.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!--Visual directions-->
+        <section class="my-24 lg:max-w-4xl mx-4 lg:mx-auto">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold pb-4">Finding the look: three directions, then one</h6>
+            <p class="text-p font-light">
+                Before designing a single page, I mocked up three complete visual directions, each
+                with its own colours, typefaces, components and photo style, so the church could
+                react to a feeling rather than a page layout.
+            </p>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-8">
+                <div class="text-p border border-neutral-400 rounded-lg overflow-hidden bg-white">
+                    <img src="./assets/thewell/direction-a.webp" width="1200" height="1533" loading="lazy" class="w-full h-auto border-b border-neutral-300" alt="Direction A, Gathering Table: linen, clay and olive colours with Fraunces headlines" />
+                    <div class="px-4 py-5">
+                        <p class="text-well-navy font-semibold">A. Gathering Table</p>
+                        <p class="font-light pt-2">Warm editorial. The Well as a long kitchen table: unhurried, well read and generous, with clay and olive on linen.</p>
+                    </div>
+                </div>
+                <div class="text-p border border-neutral-400 rounded-lg overflow-hidden bg-white">
+                    <img src="./assets/thewell/direction-b.webp" width="1200" height="1533" loading="lazy" class="w-full h-auto border-b border-neutral-300" alt="Direction B, Open Door: sand, cocoa and marigold colours with chunky display type" />
+                    <div class="px-4 py-5">
+                        <p class="text-well-navy font-semibold">B. Open Door</p>
+                        <p class="font-light pt-2">Bright and friendly. A community-centre noticeboard on a sunny day, with marigold accents and big, rounded type.</p>
+                    </div>
+                </div>
+                <div class="text-p border border-neutral-400 rounded-lg overflow-hidden bg-white">
+                    <img src="./assets/thewell/direction-c.webp" width="1200" height="1533" loading="lazy" class="w-full h-auto border-b border-neutral-300" alt="Direction C, Steady Ground: walnut, copper and linen colours with a calm serif" />
+                    <div class="px-4 py-5">
+                        <p class="text-well-navy font-semibold">C. Steady Ground</p>
+                        <p class="font-light pt-2">Grounded and reflective. Walnut and linen alternating like soil and daylight, the quietest of the three.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-p font-light pt-10">
+                <!--TODO (Anushka): add why Gathering Table won and what changed, in your words.-->
+                The second round kept the best of the first (Fraunces headings, Figtree text, fully
+                rounded buttons and the 4px system) and moved the Gathering Table voice into a new
+                colour key. Deep navy carries trust and steadiness, sunlight yellow
+                brings the welcome, and cream keeps pages soft. I tested it on a light ground for
+                reading pages and on navy for the hero and footer.
+            </p>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-8">
+                <div>
+                    <img class="w-full drop-shadow-xl rounded-lg" src="./assets/thewell/iteration-2-light.webp" width="1200" height="1533" loading="lazy" alt="Iteration 2, Navy and Sunlight on a light ground: navy, sunlight, cream, butter, mist and slate swatches, type scale and components" />
+                    <p class="text-sm font-light text-neutral-700 pt-2 text-center">Iteration 2, light ground: the direction the site is built on.</p>
+                </div>
+                <div>
+                    <img class="w-full drop-shadow-xl rounded-lg" src="./assets/thewell/iteration-2-navy.webp" width="1200" height="1533" loading="lazy" alt="Iteration 2 on a navy ground, called Lamplight: the same fonts and colours with navy as the background and yellow as the light" />
+                    <p class="text-sm font-light text-neutral-700 pt-2 text-center">Iteration 2, navy ground: used for the hero, the footer and calls to action.</p>
+                </div>
+            </div>
+        </section>
+
+        <!--Brand guidelines-->
+        <section class="my-24 py-24 bg-well-cream">
+            <div class="lg:max-w-4xl lg:mx-auto mx-4">
+                <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+                <h6 class="text-p font-semibold pb-4">Brand guidelines the volunteers can actually use</h6>
+                <p class="text-p font-light">
+                    A church brand is used by many hands: whoever makes this week's bulletin, posts on
+                    Instagram or writes a letter. So the guide is written for them, in plain words,
+                    across 29 pages: the logo and how not to use it, typography, colour, photography,
+                    layouts, social media templates and stationery. Every rule comes with an example
+                    of it in use.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+                    <figure>
+                        <img class="w-full shadow-xl rounded-lg" src="./assets/thewell/guide-logo-versions.webp" width="1600" height="988" loading="lazy" alt="Guidelines page: the primary logo, secondary logo and logo mark, each on white and on navy" />
+                        <figcaption class="text-sm font-light text-neutral-700 pt-2">Three logo versions, each for light and navy grounds.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="w-full shadow-xl rounded-lg" src="./assets/thewell/guide-construction.webp" width="1600" height="988" loading="lazy" alt="Guidelines page: logo construction from circles and the golden ratio" />
+                        <figcaption class="text-sm font-light text-neutral-700 pt-2">How the mark is built, so nobody redraws it.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="w-full shadow-xl rounded-lg" src="./assets/thewell/guide-palette.webp" width="1600" height="988" loading="lazy" alt="Guidelines page: the primary palette of navy, sunlight and cream with colour values" />
+                        <figcaption class="text-sm font-light text-neutral-700 pt-2">The primary palette, with print and screen values.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="w-full shadow-xl rounded-lg" src="./assets/thewell/guide-using-colour.webp" width="1600" height="988" loading="lazy" alt="Guidelines page: approved text and background colour pairs with contrast ratios" />
+                        <figcaption class="text-sm font-light text-neutral-700 pt-2">Colour pairs that pass contrast, and the ones that don't.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="w-full shadow-xl rounded-lg" src="./assets/thewell/guide-type-scale.webp" width="1600" height="988" loading="lazy" alt="Guidelines page: the type scale in Fraunces and Figtree" />
+                        <figcaption class="text-sm font-light text-neutral-700 pt-2">One type scale shared by print and the website.</figcaption>
+                    </figure>
+                    <figure>
+                        <img class="w-full shadow-xl rounded-lg" src="./assets/thewell/guide-social.webp" width="1600" height="988" loading="lazy" alt="Guidelines page: Instagram and Facebook post templates for events, quotes and Sunday" />
+                        <figcaption class="text-sm font-light text-neutral-700 pt-2">Post templates for events, quotes and Sundays.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!--Key decisions-->
+        <section class="my-24 lg:max-w-4xl mx-4 lg:mx-auto">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold pb-4">Three decisions that shaped the site</h6>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-4">
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-well-navy font-semibold">Events live where volunteers already are</p>
+                    <p class="font-light pt-2">
+                        Keeping members informed was the site's main job, and events were most of it.
+                        Rather than an admin screen nobody would learn, the site reads the church's
+                        Google Calendar. Add an event there and it appears on the site. Past events
+                        never show.
+                    </p>
+                </div>
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-well-navy font-semibold">Sunday at 10 AM comes first</p>
+                    <p class="font-light pt-2">
+                        A newcomer has one question: when do I show up? Plan a visit opens with
+                        "Join us on Sundays, 10 AM", the address, directions and add to calendar.
+                        Opening hours show a live Open now badge, with today's row highlighted.
+                    </p>
+                </div>
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-well-navy font-semibold">One template per listing</p>
+                    <p class="font-light pt-2">
+                        Groups, ways to serve, care and stories all come from one template each in the
+                        content editor. Members change a title, a description or a photo, and adding a
+                        listing creates its page. No code changes, no redesign.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!--The website-->
+        <section class="my-24 lg:max-w-4xl lg:mx-auto mx-4">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold">The website</h6>
+            <p class="text-p font-light pt-3">
+                I designed four pages first (Home, Who we are, Community and Plan a visit), got them
+                approved, and built from those. Scroll inside each window to see the full live page.
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-6 gap-y-12 mt-10">
+                <figure>
+                    <div class="rounded-lg bg-white shadow-2xl overflow-hidden">
+                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
+                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
+                        </div>
+                        <div class="h-[480px] overflow-y-auto" tabindex="0" role="region" aria-label="Home page, full length, scrollable">
+                            <img src="./assets/thewell/home-full.webp" width="1440" height="7378" loading="lazy" class="w-full h-auto" alt="The Well home page, full length: welcome hero with photo carousel, a place at the well, what shapes us, the 2027 to 2030 renewal plan, three ways we are making room, there is room at the table, and a plan a visit band" />
+                        </div>
+                    </div>
+                    <figcaption class="pt-3">
+                        <p class="text-well-navy font-semibold">Home</p>
+                        <p class="text-p font-light pt-1">Introduces the new name, what shapes the church and its 2027 to 2030 renewal plan, then points to a first visit.</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div class="rounded-lg bg-white shadow-2xl overflow-hidden">
+                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
+                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
+                        </div>
+                        <div class="h-[480px] overflow-y-auto" tabindex="0" role="region" aria-label="Who we are page, full length, scrollable">
+                            <img src="./assets/thewell/who-we-are-full.webp" width="1440" height="5258" loading="lazy" class="w-full h-auto" alt="Who we are page, full length: our story and people, a journey of renewal, shared priorities, why The Well, and the journey continues" />
+                        </div>
+                    </div>
+                    <figcaption class="pt-3">
+                        <p class="text-well-navy font-semibold">Who we are</p>
+                        <p class="text-p font-light pt-1">The story behind the name and the church's shared priorities, with expandable answers to "Why The Well?"</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div class="rounded-lg bg-white shadow-2xl overflow-hidden">
+                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
+                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
+                        </div>
+                        <div class="h-[480px] overflow-y-auto" tabindex="0" role="region" aria-label="Community page, full length, scrollable">
+                            <img src="./assets/thewell/community-full.webp" width="1440" height="2361" loading="lazy" class="w-full h-auto" alt="Community page: find your place at The Well, with a grid of tiles for events, find your people, serve with us, care and support, a third space, and stories" />
+                        </div>
+                    </div>
+                    <figcaption class="pt-3">
+                        <p class="text-well-navy font-semibold">Community</p>
+                        <p class="text-p font-light pt-1">A bento grid of ways in: upcoming events, groups, serving, care and support, a third space, and stories.</p>
+                    </figcaption>
+                </figure>
+                <figure>
+                    <div class="rounded-lg bg-white shadow-2xl overflow-hidden">
+                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
+                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
+                        </div>
+                        <div class="h-[480px] overflow-y-auto" tabindex="0" role="region" aria-label="Plan a visit page, full length, scrollable">
+                            <img src="./assets/thewell/plan-a-visit-full.webp" width="1440" height="2563" loading="lazy" class="w-full h-auto" alt="Plan a visit page: join us on Sundays at 10 AM with the address, opening hours with an open now badge, ways to meet with someone, and notes for your first Sunday with a map" />
+                        </div>
+                    </div>
+                    <figcaption class="pt-3">
+                        <p class="text-well-navy font-semibold">Plan a visit</p>
+                        <p class="text-p font-light pt-1">Sunday at 10 AM up front, then opening hours, booking a time with a pastor, and what to expect on a first Sunday.</p>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <!--Mobile-->
+            <p class="text-well-navy font-semibold mt-16">On a phone</p>
+            <p class="text-p font-light pt-1">Many people will open the site on a phone, often on a Sunday morning, so every page is designed to work at phone width.</p>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-6">
+                <img src="./assets/thewell/home-mobile.webp" width="780" height="1688" loading="lazy" class="w-full h-auto rounded-2xl shadow-xl border-4 border-neutral-900" alt="Home page on a phone" />
+                <img src="./assets/thewell/who-we-are-mobile.webp" width="780" height="1688" loading="lazy" class="w-full h-auto rounded-2xl shadow-xl border-4 border-neutral-900" alt="Who we are page on a phone" />
+                <img src="./assets/thewell/community-mobile.webp" width="780" height="1688" loading="lazy" class="w-full h-auto rounded-2xl shadow-xl border-4 border-neutral-900" alt="Community page on a phone" />
+                <img src="./assets/thewell/plan-a-visit-mobile.webp" width="780" height="1688" loading="lazy" class="w-full h-auto rounded-2xl shadow-xl border-4 border-neutral-900" alt="Plan a visit page on a phone" />
+            </div>
+        </section>
+
+        <!--Building it-->
+        <section class="my-24 lg:max-w-4xl mx-4 lg:mx-auto">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold pb-4">From design to a live site</h6>
+            <p class="text-p font-light">
+                I built the site myself, so the design system and the code are the same thing. The
+                colours, type and 4px spacing from the guidelines became design tokens, and every
+                component uses them.
+            </p>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-8">
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-well-navy font-semibold">Accessible by default</p>
+                    <p class="font-light pt-2">
+                        Every interactive element works with a keyboard and shows a visible focus
+                        state. Animations switch off for anyone who prefers reduced motion. Automated
+                        accessibility checks run on every page.
+                    </p>
+                </div>
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-well-navy font-semibold">Decisions written down</p>
+                    <p class="font-light pt-2">
+                        When the approved designs differed from the original spec, I recorded what
+                        changed and why, for example how help is found once there's no "I need help"
+                        button. The next person to touch the site won't undo it by accident.
+                    </p>
+                </div>
+                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
+                    <p class="text-well-navy font-semibold">Private things stay private</p>
+                    <p class="font-light pt-2">
+                        Prayer and care requests are confidential, so they're never published. People
+                        book a time through Google Calendar booking pages, or write to the church
+                        directly.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!--UI-->
+        <section class="my-24 py-24 bg-well-cream">
+            <div class="lg:max-w-4xl lg:mx-auto mx-4">
+                <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+                <h6 class="text-p font-semibold">UI Design Elements</h6>
+                <div class="pt-6">
+                    <p class="font-semibold text-neutral-700 pb-4">Colour</p>
+                    <div class="grid grid-cols-3 lg:grid-cols-6 gap-6">
+                        <div>
+                            <div class="bg-well-navy w-full h-20 rounded-lg"></div>
+                            <p class="text-p font-light pt-2 text-center text-neutral-900">Navy</p>
+                            <p class="text-sm font-light text-center text-neutral-700">1A3246</p>
+                        </div>
+                        <div>
+                            <div class="bg-well-sun w-full h-20 rounded-lg"></div>
+                            <p class="text-p font-light pt-2 text-center text-neutral-900">Sunlight</p>
+                            <p class="text-sm font-light text-center text-neutral-700">F2B33D</p>
+                        </div>
+                        <div>
+                            <div class="bg-well-cream w-full h-20 rounded-lg border border-neutral-300"></div>
+                            <p class="text-p font-light pt-2 text-center text-neutral-900">Cream</p>
+                            <p class="text-sm font-light text-center text-neutral-700">FBF7EE</p>
+                        </div>
+                        <div>
+                            <div class="bg-well-butter w-full h-20 rounded-lg"></div>
+                            <p class="text-p font-light pt-2 text-center text-neutral-900">Butter</p>
+                            <p class="text-sm font-light text-center text-neutral-700">FBE7B5</p>
+                        </div>
+                        <div>
+                            <div class="bg-well-mist w-full h-20 rounded-lg"></div>
+                            <p class="text-p font-light pt-2 text-center text-neutral-900">Mist</p>
+                            <p class="text-sm font-light text-center text-neutral-700">DCE6EE</p>
+                        </div>
+                        <div>
+                            <div class="bg-well-slate w-full h-20 rounded-lg"></div>
+                            <p class="text-p font-light pt-2 text-center text-neutral-900">Slate</p>
+                            <p class="text-sm font-light text-center text-neutral-700">4A5866</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-10">
+                    <p class="font-semibold text-neutral-700 pb-4">Type</p>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg bg-white">
+                            <p class="text-well-navy font-semibold">Fraunces</p>
+                            <p class="font-light pt-1">Headings. A soft, bookish serif that feels warm without feeling old.</p>
+                        </div>
+                        <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg bg-white">
+                            <p class="text-well-navy font-semibold">Figtree</p>
+                            <p class="font-light pt-1">Body text and interface. Round and very legible, with body text at 18px so older readers don't have to zoom.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-10">
+                    <p class="font-semibold text-neutral-700 pb-4">Built with</p>
+                    <ul class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-p font-light">
+                        <li><span class="font-semibold">Next.js</span> on Vercel</li>
+                        <li><span class="font-semibold">Sanity</span> for content members edit</li>
+                        <li><span class="font-semibold">Google Calendar</span> for events and bookings</li>
+                        <li><span class="font-semibold">Playwright</span> for page and accessibility tests</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!--Outcome-->
+        <section class="my-12 mx-4 lg:max-w-4xl lg:mx-auto">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold pb-2">Outcome</h6>
+            <p class="text-p font-light">
+                The Well launched its new identity and its first website together in December 2026.
+                The church now has a logo in three versions, master files in every colour, a brand
+                guide its volunteers can follow, and a live site at
+                <a href="https://thewellsarnia.ca" class="underline decoration-well-sun decoration-2 underline-offset-4">thewellsarnia.ca</a>
+                that stays current through the Google Calendar they already use.
+            </p>
+            <p class="text-p font-light pt-4">
+                The site has only just launched, so there's no usage data yet, and I won't claim
+                results it hasn't had. I'm maintaining it, which means I'll get to see how it does.
+            </p>
+            <p class="text-p font-semibold pt-6">What I'll be watching</p>
+            <ul class="text-p pl-4 font-light list-disc list-outside pt-2">
+                <li class="pb-1"><span class="font-semibold">Plan a visit to first Sunday:</span> do people who use directions or add to calendar actually come?</li>
+                <li class="pb-1"><span class="font-semibold">Events kept current:</span> are volunteers adding events to the calendar without being asked?</li>
+                <li><span class="font-semibold">Brand in the wild:</span> does the bulletin, Instagram and signage look like one church a few months in?</li>
+            </ul>
+        </section>
+
+        <!--Reflection-->
+        <section class="my-12 mx-4 lg:max-w-4xl lg:mx-auto">
+            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-well-sun">
+            <h6 class="text-p font-semibold pb-2">What I'd take into the next project</h6>
+            <ul class="text-p pl-4 font-light list-disc list-outside">
+                <li class="pb-2">
+                    <span class="font-semibold">Agree on the job before the look.</span>
+                    Writing down that the site was for members first and newcomers second gave every
+                    later decision something to point back to, from the calendar to the order of the
+                    home page.
+                </li>
+                <li class="pb-2">
+                    <span class="font-semibold">Show directions, not drafts.</span>
+                    Three complete visual directions, each with colour, type, components and photo
+                    style, gave the church something concrete to react to. The second round could
+                    then build on the parts that worked instead of starting over.
+                </li>
+                <li>
+                    <span class="font-semibold">Design for whoever maintains it.</span>
+                    The people keeping this brand alive are volunteers, not designers. Writing the
+                    guide for them, and wiring the site to tools they already use, mattered as much as
+                    the logo itself.
+                </li>
+            </ul>
+        </section>
+    </main>
+
+      <!--Footer-->
+      <footer class="mt-12 lg:max-w-4xl lg:mx-auto mx-4">
+        <hr class="h-px bg-neutral-300">
+        <div class="py-5 flex flex-col lg:flex-row lg:justify-between">
+            <div>
+                <p class="text-sm font-light text-center">Designed by Anushka Sharma.</p>
+            </div>
+            <div class="mt-3 lg:mt-0 flex flex-row justify-center">
+                <a href="mailto: anushkaadesign@gmail.com">
+                    <img class="lg:my-0 mx-2 w-7 h-7" src="./assets/email.png" alt="Email" />
+                </a>
+                <a href="https://www.linkedin.com/in/sanushkaa4/">
+                    <img class="lg:my-0 mx-2 w-7 h-7" src="./assets/Linkedin.png" alt="Linkedin" />
+                </a>
+                <a href="https://dribbble.com/AnushkaaSharma">
+                    <img class="lg:my-0 mx-2 w-7 h-7" src="./assets/dribbble.png" alt="Dribbble" />
+                </a>
+                <a href="https://medium.com/@sanushkaa4">
+                    <img class="lg:my-0 mx-2 w-7 h-7" src="./assets/medium.png" alt="Medium" />
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!--Feather Icons-->
+    <script>
+        feather.replace()
+    </script>
+</body>
+</html>
