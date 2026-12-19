@@ -1004,6 +1004,10 @@ video {
   width: 42%;
 }
 
+.w-\[46\%\]{
+  width: 46%;
+}
+
 .w-\[50\%\]{
   width: 50%;
 }
@@ -1406,6 +1410,11 @@ video {
 .bg-\[\#F6D9D2\]{
   --tw-bg-opacity: 1;
   background-color: rgb(246 217 210 / var(--tw-bg-opacity));
+}
+
+.bg-\[\#FDF0D5\]{
+  --tw-bg-opacity: 1;
+  background-color: rgb(253 240 213 / var(--tw-bg-opacity));
 }
 
 .bg-\[\#FEBC2E\]{
