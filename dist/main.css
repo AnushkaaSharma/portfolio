@@ -634,20 +634,12 @@ video {
   top: -0.75rem;
 }
 
-.bottom-\[11\%\]{
-  bottom: 11%;
-}
-
 .bottom-\[6\%\]{
   bottom: 6%;
 }
 
 .bottom-\[8\%\]{
   bottom: 8%;
-}
-
-.bottom-\[9\%\]{
-  bottom: 9%;
 }
 
 .left-0{
@@ -704,10 +696,6 @@ video {
 
 .top-\[7\%\]{
   top: 7%;
-}
-
-.top-\[9\%\]{
-  top: 9%;
 }
 
 .order-1{
@@ -770,10 +758,6 @@ video {
 .my-auto{
   margin-top: auto;
   margin-bottom: auto;
-}
-
-.-ml-\[1\.5\%\]{
-  margin-left: -1.5%;
 }
 
 .-mt-14{
@@ -896,28 +880,12 @@ video {
   display: none;
 }
 
-.aspect-\[16\/10\]{
-  aspect-ratio: 16/10;
-}
-
 .aspect-\[6\/5\]{
   aspect-ratio: 6/5;
 }
 
 .aspect-\[7\/5\]{
   aspect-ratio: 7/5;
-}
-
-.aspect-\[732\/279\]{
-  aspect-ratio: 732/279;
-}
-
-.aspect-\[830\/190\]{
-  aspect-ratio: 830/190;
-}
-
-.aspect-\[846\/386\]{
-  aspect-ratio: 846/386;
 }
 
 .aspect-square{
@@ -1016,10 +984,6 @@ video {
   width: 1.75rem;
 }
 
-.w-\[103\%\]{
-  width: 103%;
-}
-
 .w-\[19\%\]{
   width: 19%;
 }
@@ -1028,12 +992,16 @@ video {
   width: 24%;
 }
 
+.w-\[34\%\]{
+  width: 34%;
+}
+
 .w-\[38\%\]{
   width: 38%;
 }
 
-.w-\[46\%\]{
-  width: 46%;
+.w-\[42\%\]{
+  width: 42%;
 }
 
 .w-\[50\%\]{
@@ -1044,20 +1012,20 @@ video {
   width: 54%;
 }
 
-.w-\[58\%\]{
-  width: 58%;
-}
-
-.w-\[60\%\]{
-  width: 60%;
+.w-\[56\%\]{
+  width: 56%;
 }
 
 .w-\[62\%\]{
   width: 62%;
 }
 
-.w-\[78\%\]{
-  width: 78%;
+.w-\[66\%\]{
+  width: 66%;
+}
+
+.w-\[70\%\]{
+  width: 70%;
 }
 
 .w-\[80\%\]{
@@ -1090,10 +1058,6 @@ video {
 
 .max-w-lg{
   max-width: 32rem;
-}
-
-.max-w-none{
-  max-width: none;
 }
 
 .max-w-xl{
@@ -1331,10 +1295,6 @@ video {
   border-radius: 0.375rem;
 }
 
-.rounded-sm{
-  border-radius: 0.125rem;
-}
-
 .rounded-xl{
   border-radius: 0.75rem;
 }
@@ -1436,21 +1396,6 @@ video {
 .bg-\[\#D3E7E4\]{
   --tw-bg-opacity: 1;
   background-color: rgb(211 231 228 / var(--tw-bg-opacity));
-}
-
-.bg-\[\#DCE4F7\]{
-  --tw-bg-opacity: 1;
-  background-color: rgb(220 228 247 / var(--tw-bg-opacity));
-}
-
-.bg-\[\#DCEFD8\]{
-  --tw-bg-opacity: 1;
-  background-color: rgb(220 239 216 / var(--tw-bg-opacity));
-}
-
-.bg-\[\#E3E6FA\]{
-  --tw-bg-opacity: 1;
-  background-color: rgb(227 230 250 / var(--tw-bg-opacity));
 }
 
 .bg-\[\#F3E3D3\]{
@@ -1959,11 +1904,6 @@ video {
   letter-spacing: 0.025em;
 }
 
-.text-\[\#FB8359\]{
-  --tw-text-opacity: 1;
-  color: rgb(251 131 89 / var(--tw-text-opacity));
-}
-
 .text-\[\#FDF0D5\]{
   --tw-text-opacity: 1;
   color: rgb(253 240 213 / var(--tw-text-opacity));
@@ -2105,18 +2045,13 @@ video {
   outline-style: solid;
 }
 
-.ring-1{
-  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
-  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
-  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
-}
-
-.ring-black\/5{
-  --tw-ring-color: rgb(0 0 0 / 0.05);
-}
-
 .blur{
   --tw-blur: blur(8px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.drop-shadow{
+  --tw-drop-shadow: drop-shadow(0 1px 2px rgb(0 0 0 / 0.1)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.06));
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
@@ -2569,6 +2504,154 @@ section:hover .animate-marquee {
   display: none;
 }
 
+/* Craft lightbox (CSS Labs logo) */
+
+.craft-dialog {
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  width: min(90vw, 720px);
+  max-width: none;
+  overflow: visible;
+}
+
+.craft-dialog::backdrop {
+  background: rgba(20, 20, 20, .72);
+}
+
+.craft-dialog-stage {
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.craft-dialog-stage img {
+  width: 62%;
+  height: auto;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 20px 25px rgba(0,0,0,.1));
+}
+
+.craft-dialog-photo {
+  aspect-ratio: auto;
+  overflow: hidden;
+}
+
+.craft-dialog-photo img {
+  width: 100%;
+  image-rendering: auto;
+  filter: none;
+}
+
+.craft-dialog-gallery {
+  aspect-ratio: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 12px;
+  max-height: 85vh;
+  overflow-y: auto;
+  align-items: start;
+}
+
+.craft-dialog-gallery img {
+  width: 100%;
+  image-rendering: auto;
+  filter: none;
+  border-radius: 4px;
+}
+
+.craft-slides {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.craft-slide {
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.craft-slide[hidden] {
+  display: none;
+}
+
+.craft-slide-photo {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.craft-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+  color: #FAF5EE;
+}
+
+.craft-pager-cap {
+  margin: 0;
+  flex: 1;
+  text-align: center;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.craft-pager-cap span {
+  font-weight: 700;
+  margin-right: 8px;
+  opacity: .7;
+}
+
+.craft-pager-btn {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 9999px;
+  background: #FAF5EE;
+  color: #333333;
+  font-size: 20px;
+  line-height: 1;
+  transition: background .2s;
+}
+
+.craft-pager-btn:hover {
+  background: #ECECEC;
+}
+
+.craft-pager-btn:focus-visible {
+  outline: 2px solid #FAF5EE;
+  outline-offset: 3px;
+}
+
+.craft-dialog-close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  background: #FAF5EE;
+  color: #333333;
+  font-size: 26px;
+  line-height: 1;
+  box-shadow: 0 4px 12px rgba(0,0,0,.2);
+}
+
+.craft-dialog-close:focus-visible {
+  outline: 2px solid #FAF5EE;
+  outline-offset: 3px;
+}
+
 /* Craft grid: image-only cards, the whole shot zooms slightly on hover */
 
 .craft-card {
@@ -2727,14 +2810,6 @@ section:hover .animate-marquee {
 
   .sm\:grid-cols-2{
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .sm\:grid-cols-3{
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .sm\:gap-6{
-    gap: 1.5rem;
   }
 
   .sm\:space-x-10 > :not([hidden]) ~ :not([hidden]){
@@ -2930,17 +3005,8 @@ section:hover .animate-marquee {
     gap: 6rem;
   }
 
-  .lg\:gap-8{
-    gap: 2rem;
-  }
-
   .lg\:p-14{
     padding: 3.5rem;
-  }
-
-  .lg\:py-24{
-    padding-top: 6rem;
-    padding-bottom: 6rem;
   }
 
   .lg\:py-28{

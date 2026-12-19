@@ -8,6 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400&family=Figtree:wght@600&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="  rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="../src/navbar.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
@@ -69,12 +70,12 @@
         </div>
         <div id="craft-grid" class="lg:max-w-7xl lg:mx-auto mx-4 px-2 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
 
-            <!--Northfold Creative: just the logo; opens the logo process page-->
-            <a href="northfold-logo.html" class="craft-card" data-category="logos" aria-label="Northfold Creative logo">
+            <!--Northfold Creative: primary logo; opens it larger-->
+            <button type="button" class="craft-card w-full text-left" data-category="logos" data-open="northfold-dialog" aria-label="Northfold Creative logo, open larger" aria-haspopup="dialog">
                 <div class="craft-thumb bg-[#00478F] flex items-center justify-center">
-                    <svg viewBox="0 0 145 88" class="w-[46%] h-auto text-[#FDF0D5]" role="img" aria-label="Northfold Creative logo: the letters n and c drawn as one line"><path fill="currentColor" d="M80 46C80 53.7974 82.9501 61.2755 88.2012 66.7891C93.4522 72.3025 100.574 75.4004 108 75.4004C115.426 75.4004 122.548 72.3025 127.799 66.7891C128.638 65.9076 129.418 64.9752 130.138 64H144.14C142.196 68.3025 139.552 72.2667 136.284 75.6982C128.783 83.5748 118.609 88 108 88C97.3913 88 87.2173 83.5748 79.7158 75.6982C72.2144 67.8217 68 57.1391 68 46C68 38.2026 65.0498 30.7245 59.7988 25.2109C54.5478 19.6975 47.426 16.5996 40 16.5996C32.574 16.5996 25.4522 19.6975 20.2012 25.2109C14.9502 30.7245 12 38.2026 12 46V88H0V16C9.62045e-05 10.0783 2.2864 4.57451 6.20508 0C7.45658 1.56874 8.52447 3.24079 9.38965 4.99316C11.1124 8.48272 11.9999 12.223 12 16V16.0098C19.4733 8.31695 29.5239 4 40 4C50.6087 4 60.7827 8.42523 68.2842 16.3018C75.7856 24.1783 80 34.8609 80 46Z"/><path fill="currentColor" d="M109.546 4C119.701 4.00006 129.44 8.42531 136.62 16.3018C139.748 19.7333 142.28 23.6974 144.141 28H130.736C130.048 27.0249 129.302 26.0923 128.498 25.2109C123.472 19.6975 116.654 16.5997 109.546 16.5996C102.438 16.5996 95.6201 19.6975 90.5938 25.2109C85.7245 30.5521 82.9215 37.7369 82.751 45.2695L82.7432 46C82.7432 38.121 80.7226 30.4716 77 23.8809C78.5403 21.1538 80.3702 18.607 82.4717 16.3018C89.6523 8.42531 99.3911 4.00002 109.546 4Z"/></svg>
+                    <svg viewBox="298.7 204 1047.6 664.7" class="w-[50%] h-auto text-[#FDF0D5]" role="img" aria-label="Northfold Creative primary logo: the nc symbol above the words Northfold Creative"><path fill="currentColor" d="M532 556V268A97.33 97.33 0 0 1 556 204A97.33 97.33 0 0 1 580 268A160 168 0 0 1 852 388A112 117.6 0 0 0 1052.5 460H1108A160 168 0 0 1 804 388A112 117.6 0 0 0 580 388V556ZM840 299.5A153 168 0 0 1 1108 316H1054.5A107.5 117.6 0 0 0 862.4 388A170.4 178 0 0 0 840 299.5ZM298.7 744V654.4H315.8L368.7 719H360.4V654.4H380.9V744H363.8L310.9 679.4H319.2V744ZM471.1 745.5Q460.5 745.5 451.5 742.1Q442.5 738.6 435.9 732.3Q429.3 726.1 425.7 717.6Q422 709.2 422 699.2Q422 689.2 425.7 680.7Q429.3 672.3 435.9 666.1Q442.5 659.8 451.5 656.3Q460.4 652.9 471 652.9Q481.6 652.9 490.6 656.3Q499.5 659.8 506 666Q512.6 672.3 516.3 680.7Q520 689.1 520 699.2Q520 709.2 516.3 717.7Q512.6 726.2 506 732.4Q499.5 738.6 490.6 742.1Q481.6 745.5 471.1 745.5ZM471 727.9Q477 727.9 482.1 725.8Q487.2 723.8 491 719.9Q494.8 716.1 496.9 710.8Q499 705.6 499 699.2Q499 692.8 496.9 687.6Q494.8 682.3 491 678.5Q487.2 674.6 482.1 672.6Q477 670.5 471 670.5Q465 670.5 459.9 672.6Q454.8 674.7 451 678.5Q447.2 682.3 445.1 687.6Q443 692.8 443 699.2Q443 705.5 445.1 710.8Q447.2 716.1 451 719.9Q454.8 723.8 459.9 725.9Q465 727.9 471 727.9ZM561.2 744V654.4H599.4Q618.2 654.4 628.5 663.1Q638.9 671.7 638.9 686.9Q638.9 696.9 634.2 704.1Q629.5 711.3 620.7 715.1Q612 719 599.9 719H572.7L582 710V744ZM618.2 744 595.8 711.4H617.9L640.6 744ZM582 712.2 572.7 702.5H598.9Q608.4 702.5 613.2 698.3Q617.9 694.2 617.9 686.9Q617.9 679.5 613.2 675.4Q608.4 671.3 598.9 671.3H572.7L582 661.5ZM698.1 744V671.3H669.5V654.4H747.6V671.3H718.9V744ZM845.7 744V654.4H866.5V744ZM784.3 744V654.4H805.1V744ZM803.5 707.3V689.8H847.2V707.3ZM913.3 744V654.4H981V671.1H934.1V744ZM932.5 711.4V694.7H975.6V711.4ZM1063.3 745.5Q1052.7 745.5 1043.7 742.1Q1034.7 738.6 1028.1 732.3Q1021.5 726.1 1017.9 717.6Q1014.2 709.2 1014.2 699.2Q1014.2 689.2 1017.9 680.7Q1021.5 672.3 1028.1 666.1Q1034.7 659.8 1043.7 656.3Q1052.6 652.9 1063.2 652.9Q1073.8 652.9 1082.8 656.3Q1091.7 659.8 1098.2 666Q1104.8 672.3 1108.5 680.7Q1112.2 689.1 1112.2 699.2Q1112.2 709.2 1108.5 717.7Q1104.8 726.2 1098.2 732.4Q1091.7 738.6 1082.8 742.1Q1073.8 745.5 1063.3 745.5ZM1063.2 727.9Q1069.2 727.9 1074.3 725.8Q1079.4 723.8 1083.2 719.9Q1087 716.1 1089.1 710.8Q1091.2 705.6 1091.2 699.2Q1091.2 692.8 1089.1 687.6Q1087 682.3 1083.2 678.5Q1079.4 674.6 1074.3 672.6Q1069.2 670.5 1063.2 670.5Q1057.2 670.5 1052.1 672.6Q1047 674.7 1043.2 678.5Q1039.4 682.3 1037.3 687.6Q1035.2 692.8 1035.2 699.2Q1035.2 705.5 1037.3 710.8Q1039.4 716.1 1043.2 719.9Q1047 723.8 1052.1 725.9Q1057.2 727.9 1063.2 727.9ZM1153.5 744V654.4H1174.3V727.1H1219.1V744ZM1256.2 744V654.4H1296.9Q1311.6 654.4 1322.7 660Q1333.8 665.5 1340 675.5Q1346.3 685.6 1346.3 699.2Q1346.3 712.8 1340 722.8Q1333.8 732.9 1322.7 738.4Q1311.6 744 1296.9 744ZM1277 727H1295.9Q1304.9 727 1311.4 723.6Q1318 720.2 1321.7 714Q1325.3 707.7 1325.3 699.2Q1325.3 690.6 1321.7 684.4Q1318 678.2 1311.4 674.8Q1304.9 671.4 1295.9 671.4H1277ZM620.3 868.6Q612.7 868.6 606.3 866.1Q599.9 863.5 595.1 858.9Q590.4 854.3 587.7 848Q585.1 841.8 585.1 834.4Q585.1 827 587.7 820.8Q590.4 814.5 595.2 809.9Q599.9 805.3 606.3 802.7Q612.8 800.2 620.3 800.2Q627.7 800.2 634.1 802.7Q640.5 805.1 645 810L640.4 814.5Q636.3 810.3 631.3 808.4Q626.3 806.5 620.6 806.5Q614.5 806.5 609.3 808.6Q604.1 810.7 600.3 814.5Q596.4 818.3 594.3 823.3Q592.2 828.4 592.2 834.4Q592.2 840.4 594.3 845.5Q596.4 850.5 600.3 854.3Q604.1 858.1 609.3 860.2Q614.5 862.3 620.6 862.3Q626.3 862.3 631.3 860.3Q636.3 858.4 640.4 854.2L645 858.7Q640.5 863.6 634.1 866.1Q627.7 868.6 620.3 868.6ZM659.2 868V800.8H684.3Q697.1 800.8 704.4 806.9Q711.8 813 711.8 823.8Q711.8 830.9 708.5 836.1Q705.2 841.2 699 844Q692.9 846.7 684.3 846.7H663.1L666.2 843.4V868ZM705.1 868 687.8 843.6H695.5L712.8 868ZM666.2 844 663.1 840.6H684.2Q694.2 840.6 699.5 836.2Q704.7 831.8 704.7 823.8Q704.7 815.7 699.5 811.4Q694.2 807 684.2 807H663.1L666.2 803.5ZM728.7 868V800.8H774.8V807H735.7V861.8H776.2V868ZM735 836.9V830.8H770.6V836.9ZM782.2 868 812.9 800.8H819.9L850.7 868H843.2L814.9 804.9H817.8L789.6 868ZM794.3 850.1 796.4 844.3H835.5L837.6 850.1ZM871.4 868V807H847.7V800.8H902V807H878.4V868ZM913.3 868V800.8H920.3V868ZM960.3 868 930.5 800.8H938.2L966.1 864H961.8L989.9 800.8H997L967.3 868ZM1006.5 868V800.8H1052.6V807H1013.5V861.8H1054V868ZM1012.8 836.9V830.8H1048.4V836.9Z"/></svg>
                 </div>
-            </a>
+            </button>
 
             <!--Stripe checkout theming-->
             <a href="stripe.html" class="craft-card" data-category="uiux" aria-label="Stripe Checkout Theming study">
@@ -85,67 +86,30 @@
                 </div>
             </a>
 
-            <!--CSS Labs: pixel-art logo on a faint pixel grid-->
-            <div class="craft-card" data-category="logos">
+            <!--CSS Labs: pixel-art logo on a faint pixel grid; opens the logo large-->
+            <button type="button" class="craft-card w-full text-left" data-category="logos" data-open="csslabs-dialog" aria-label="CSS Labs logo, open larger" aria-haspopup="dialog">
                 <div class="craft-thumb bg-[#D3E7E4] flex items-center justify-center" style="background-image:linear-gradient(rgba(58,68,77,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(58,68,77,.07) 1px,transparent 1px);background-size:16px 16px">
                     <img src="assets/craft/CSS%20Labs%20Logo/csslabs.webp" alt="CSS Labs logo: the words CSS Labs over a pixel-art cookie" width="536" height="400" class="w-[62%] h-auto drop-shadow-xl" />
                 </div>
-            </div>
+            </button>
 
-            <!--Worldlink, FIFA World Cup 2022 microsite-->
-            <div class="craft-card" data-category="uiux">
-                <div class="craft-thumb bg-[#E3E6FA]">
-                    <div class="absolute left-[7%] top-[9%] w-[78%] rounded-lg bg-white shadow-2xl overflow-hidden">
-                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
-                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
-                        </div>
-                        <div class="aspect-[16/10] overflow-hidden">
-                            <img src="assets/craft/worldlinkfifa2020webdesign.webp" alt="Worldlink FIFA World Cup 2022 microsite: live scores and match schedule" class="w-[103%] max-w-none -ml-[1.5%] h-auto" />
-                        </div>
-                    </div>
-                    <div role="img" aria-label="Close-up of the live match card: Argentina 0, Belgium 0" class="absolute right-[5%] bottom-[11%] w-[62%] aspect-[830/190] rounded-lg bg-white shadow-2xl ring-1 ring-black/5" style="background-image:url('assets/craft/worldlinkfifa2020webdesign.webp');background-size:229.4% auto;background-position:11.6% 23.1%;background-repeat:no-repeat"></div>
+            <!--The Well: secondary (horizontal) logo, reversed on navy; opens it larger-->
+            <button type="button" class="craft-card w-full text-left" data-category="logos" data-open="thewell-dialog" aria-label="The Well logo, open larger" aria-haspopup="dialog">
+                <div class="craft-thumb bg-well-navy flex items-center justify-center">
+                    <svg viewBox="0 0 520 160" class="w-[66%] h-auto" role="img" aria-label="The Well, a community church: secondary logo"><g transform="translate(-20 -20)"><defs>
+  <clipPath id="kpx1"><circle cx="100" cy="100" r="80"/></clipPath>
+  <clipPath id="abpx1"><path d="M14 107.5 C36 97.5 50 93.5 66 94.5 C90 98.5 110 115.5 138 113.5 C158 111.5 170 105.5 188 100.5 L200 -20 L0 -20 Z"/></clipPath>
+  <mask id="jpx1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><line x1="100" y1="100" x2="70.8" y2="-26.7" stroke="#000" stroke-width="5.5"/><line x1="100" y1="100" x2="129.2" y2="-26.7" stroke="#000" stroke-width="5.5"/><path d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#000"/></mask>
+  <mask id="qpx1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/></mask>
+  <mask id="wpx1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><path d="M14 135 C36 125 50 121 66 122 C90 126 110 143 138 141 C158 139 170 133 188 128" fill="none" stroke="#000" stroke-width="5.5"/><path d="M14 157 C36 147 50 143 66 144 C90 148 110 165 138 163 C158 161 170 155 188 150" fill="none" stroke="#000" stroke-width="5.5"/></mask>
+</defs>
+<g clip-path="url(#abpx1)"><g mask="url(#jpx1)"><path fill-rule="evenodd" d="M20 100 A80 80 0 1 0 180 100 A80 80 0 1 0 20 100 Z M50.6 100 A49.4 49.4 0 1 0 149.4 100 A49.4 49.4 0 1 0 50.6 100 Z" fill="#FBF7EE"/></g><path mask="url(#qpx1)" d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#F2B33D"/></g>
+<g clip-path="url(#kpx1)" mask="url(#wpx1)"><path d="M14 113 C36 103 50 99 66 100 C90 104 110 121 138 119 C158 117 170 111 188 106 L200 200 L0 200 Z" fill="#F2B33D"/></g><g clip-path="url(#abpx1)"><rect x="96.0" y="56.1" width="8" height="80" fill="#FBF7EE"/><rect x="85.2" y="70.4" width="29.7" height="8" fill="#FBF7EE"/></g></g><text x="196" y="94" font-family="Fraunces, Georgia, serif" font-weight="400" font-size="78" textLength="312" lengthAdjust="spacingAndGlyphs" fill="#FBF7EE">The Well</text><text x="199" y="130" font-family="Figtree, system-ui, sans-serif" font-weight="600" font-size="13" textLength="306" lengthAdjust="spacing" fill="#FBF7EE">A COMMUNITY CHURCH</text></svg>
                 </div>
-            </div>
-
-            <!--Webzenia agency landing page (Dribbble-style shot, same layout as Goodness)-->
-            <div class="craft-card" data-category="uiux">
-                <div class="craft-thumb bg-[#DCE4F7]">
-                    <div class="absolute left-[7%] top-[9%] w-[78%] rounded-lg bg-white shadow-2xl overflow-hidden">
-                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
-                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
-                        </div>
-                        <div class="aspect-[16/10] overflow-hidden">
-                            <img src="assets/craft/webzenia-landing.webp" alt="Webzenia landing page hero: We accelerate success for visionary brands" class="w-full h-auto" />
-                        </div>
-                    </div>
-                    <!--Zoomed crop of the blog cards from the same page-->
-                    <div role="img" aria-label="Close-up of the Webzenia articles and blogs cards" class="absolute right-[5%] bottom-[9%] w-[60%] aspect-[732/279] rounded-lg bg-white shadow-2xl ring-1 ring-black/5" style="background-image:url('assets/craft/webzenia-landing.webp');background-size:109.3% auto;background-position:50% 65.8%;background-repeat:no-repeat"></div>
-                </div>
-            </div>
-
-            <!--Goodness dog treats, product description page-->
-            <div class="craft-card" data-category="uiux">
-                <div class="craft-thumb bg-[#DCEFD8]">
-                    <div class="absolute left-[7%] top-[9%] w-[78%] rounded-lg bg-white shadow-2xl overflow-hidden">
-                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
-                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
-                        </div>
-                        <div class="aspect-[16/10] overflow-hidden">
-                            <img src="assets/craft/goodness-pdp.webp" alt="Goodness product page for air-dried chicken neck dog treats, with size picker and add-to-cart" class="w-full h-auto" />
-                        </div>
-                    </div>
-                    <div role="img" aria-label="Close-up of a dog running on a beach beside a Free Express Delivery tile" class="absolute right-[5%] bottom-[9%] w-[58%] aspect-[846/386] rounded-lg shadow-2xl ring-1 ring-black/5" style="background-image:url('assets/craft/goodness-pdp.webp');background-size:141.8% auto;background-position:49.4% 69.6%;background-repeat:no-repeat"></div>
-                </div>
-            </div>
+            </button>
 
             <!--Asia Recruitment Nepal brochure: pages fanned like cards-->
-            <a href="arn.html" class="craft-card" data-category="graphics" aria-label="Asia Recruitment Nepal brochure">
+            <button type="button" class="craft-card w-full text-left" data-category="graphics" data-open="arn-dialog" aria-label="Asia Recruitment Nepal brochure, open larger" aria-haspopup="dialog">
                 <div class="craft-thumb bg-[#30323D]">
                     <div class="fan">
                         <img src="assets/craft/arn/p12.webp" alt="Brochure page: organizational chart" style="--r:-12deg;--x:-42%;--y:5%" />
@@ -153,21 +117,137 @@
                         <img src="assets/craft/arn/p01.webp" alt="Asia Recruitment Nepal brochure cover with Boudhanath stupa" style="--r:0deg;--x:0%;--y:-2%" />
                     </div>
                 </div>
-            </a>
+            </button>
 
             <!--Instrumental series: illustrations for a friend's music videos-->
-            <a href="illustrations.html" class="craft-card" data-category="graphics" aria-label="Instrumental Series illustrations">
+            <button type="button" class="craft-card w-full text-left" data-category="graphics" data-open="illustrations-dialog" aria-label="Instrumental Series illustrations, open larger" aria-haspopup="dialog">
                 <div class="craft-thumb bg-wildfire-bg">
                     <img src="assets/craft/Illustrations/the-reason.webp" alt="Illustration of a pianist performing on a stage under spotlights" class="absolute left-[5%] top-[7%] w-[54%] h-auto rounded shadow-xl -rotate-3" />
                     <img src="assets/craft/Illustrations/second.webp" alt="Illustration of a couple talking at a table in a coffee shop" class="absolute right-[5%] top-[13%] w-[50%] h-auto rounded shadow-xl rotate-2" />
                     <img src="assets/craft/Illustrations/first-2.webp" alt="Illustration of a couple walking under an umbrella by a lake in the rain" class="absolute left-[11%] bottom-[8%] w-[50%] h-auto rounded shadow-2xl rotate-1" />
                     <img src="assets/craft/Illustrations/first-1.webp" alt="Illustration of neighbours on facing balconies at sunrise, one reading, one holding a mug" class="absolute right-[9%] bottom-[6%] w-[38%] h-auto rounded shadow-2xl -rotate-2" />
                 </div>
-            </a>
+            </button>
 
         </div>
     </section>
 
+
+    <!--CSS Labs logo, shown large-->
+    <dialog id="csslabs-dialog" class="craft-dialog" aria-label="CSS Labs logo">
+        <div class="craft-dialog-stage bg-[#D3E7E4]" style="background-image:linear-gradient(rgba(58,68,77,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(58,68,77,.07) 1px,transparent 1px);background-size:16px 16px;background-size:24px 24px">
+            <img src="assets/craft/CSS%20Labs%20Logo/csslabs.webp" alt="CSS Labs logo: the words CSS Labs over a pixel-art cookie" width="536" height="400" />
+        </div>
+        <form method="dialog"><button class="craft-dialog-close" aria-label="Close">&times;</button></form>
+    </dialog>
+
+    <!--Northfold Creative primary logo, shown large-->
+    <dialog id="northfold-dialog" class="craft-dialog" aria-label="Northfold Creative logo">
+        <div class="craft-dialog-stage bg-[#00478F]">
+            <svg viewBox="298.7 204 1047.6 664.7" class="w-[56%] h-auto text-[#FDF0D5]" role="img" aria-label="Northfold Creative primary logo: the nc symbol above the words Northfold Creative"><path fill="currentColor" d="M532 556V268A97.33 97.33 0 0 1 556 204A97.33 97.33 0 0 1 580 268A160 168 0 0 1 852 388A112 117.6 0 0 0 1052.5 460H1108A160 168 0 0 1 804 388A112 117.6 0 0 0 580 388V556ZM840 299.5A153 168 0 0 1 1108 316H1054.5A107.5 117.6 0 0 0 862.4 388A170.4 178 0 0 0 840 299.5ZM298.7 744V654.4H315.8L368.7 719H360.4V654.4H380.9V744H363.8L310.9 679.4H319.2V744ZM471.1 745.5Q460.5 745.5 451.5 742.1Q442.5 738.6 435.9 732.3Q429.3 726.1 425.7 717.6Q422 709.2 422 699.2Q422 689.2 425.7 680.7Q429.3 672.3 435.9 666.1Q442.5 659.8 451.5 656.3Q460.4 652.9 471 652.9Q481.6 652.9 490.6 656.3Q499.5 659.8 506 666Q512.6 672.3 516.3 680.7Q520 689.1 520 699.2Q520 709.2 516.3 717.7Q512.6 726.2 506 732.4Q499.5 738.6 490.6 742.1Q481.6 745.5 471.1 745.5ZM471 727.9Q477 727.9 482.1 725.8Q487.2 723.8 491 719.9Q494.8 716.1 496.9 710.8Q499 705.6 499 699.2Q499 692.8 496.9 687.6Q494.8 682.3 491 678.5Q487.2 674.6 482.1 672.6Q477 670.5 471 670.5Q465 670.5 459.9 672.6Q454.8 674.7 451 678.5Q447.2 682.3 445.1 687.6Q443 692.8 443 699.2Q443 705.5 445.1 710.8Q447.2 716.1 451 719.9Q454.8 723.8 459.9 725.9Q465 727.9 471 727.9ZM561.2 744V654.4H599.4Q618.2 654.4 628.5 663.1Q638.9 671.7 638.9 686.9Q638.9 696.9 634.2 704.1Q629.5 711.3 620.7 715.1Q612 719 599.9 719H572.7L582 710V744ZM618.2 744 595.8 711.4H617.9L640.6 744ZM582 712.2 572.7 702.5H598.9Q608.4 702.5 613.2 698.3Q617.9 694.2 617.9 686.9Q617.9 679.5 613.2 675.4Q608.4 671.3 598.9 671.3H572.7L582 661.5ZM698.1 744V671.3H669.5V654.4H747.6V671.3H718.9V744ZM845.7 744V654.4H866.5V744ZM784.3 744V654.4H805.1V744ZM803.5 707.3V689.8H847.2V707.3ZM913.3 744V654.4H981V671.1H934.1V744ZM932.5 711.4V694.7H975.6V711.4ZM1063.3 745.5Q1052.7 745.5 1043.7 742.1Q1034.7 738.6 1028.1 732.3Q1021.5 726.1 1017.9 717.6Q1014.2 709.2 1014.2 699.2Q1014.2 689.2 1017.9 680.7Q1021.5 672.3 1028.1 666.1Q1034.7 659.8 1043.7 656.3Q1052.6 652.9 1063.2 652.9Q1073.8 652.9 1082.8 656.3Q1091.7 659.8 1098.2 666Q1104.8 672.3 1108.5 680.7Q1112.2 689.1 1112.2 699.2Q1112.2 709.2 1108.5 717.7Q1104.8 726.2 1098.2 732.4Q1091.7 738.6 1082.8 742.1Q1073.8 745.5 1063.3 745.5ZM1063.2 727.9Q1069.2 727.9 1074.3 725.8Q1079.4 723.8 1083.2 719.9Q1087 716.1 1089.1 710.8Q1091.2 705.6 1091.2 699.2Q1091.2 692.8 1089.1 687.6Q1087 682.3 1083.2 678.5Q1079.4 674.6 1074.3 672.6Q1069.2 670.5 1063.2 670.5Q1057.2 670.5 1052.1 672.6Q1047 674.7 1043.2 678.5Q1039.4 682.3 1037.3 687.6Q1035.2 692.8 1035.2 699.2Q1035.2 705.5 1037.3 710.8Q1039.4 716.1 1043.2 719.9Q1047 723.8 1052.1 725.9Q1057.2 727.9 1063.2 727.9ZM1153.5 744V654.4H1174.3V727.1H1219.1V744ZM1256.2 744V654.4H1296.9Q1311.6 654.4 1322.7 660Q1333.8 665.5 1340 675.5Q1346.3 685.6 1346.3 699.2Q1346.3 712.8 1340 722.8Q1333.8 732.9 1322.7 738.4Q1311.6 744 1296.9 744ZM1277 727H1295.9Q1304.9 727 1311.4 723.6Q1318 720.2 1321.7 714Q1325.3 707.7 1325.3 699.2Q1325.3 690.6 1321.7 684.4Q1318 678.2 1311.4 674.8Q1304.9 671.4 1295.9 671.4H1277ZM620.3 868.6Q612.7 868.6 606.3 866.1Q599.9 863.5 595.1 858.9Q590.4 854.3 587.7 848Q585.1 841.8 585.1 834.4Q585.1 827 587.7 820.8Q590.4 814.5 595.2 809.9Q599.9 805.3 606.3 802.7Q612.8 800.2 620.3 800.2Q627.7 800.2 634.1 802.7Q640.5 805.1 645 810L640.4 814.5Q636.3 810.3 631.3 808.4Q626.3 806.5 620.6 806.5Q614.5 806.5 609.3 808.6Q604.1 810.7 600.3 814.5Q596.4 818.3 594.3 823.3Q592.2 828.4 592.2 834.4Q592.2 840.4 594.3 845.5Q596.4 850.5 600.3 854.3Q604.1 858.1 609.3 860.2Q614.5 862.3 620.6 862.3Q626.3 862.3 631.3 860.3Q636.3 858.4 640.4 854.2L645 858.7Q640.5 863.6 634.1 866.1Q627.7 868.6 620.3 868.6ZM659.2 868V800.8H684.3Q697.1 800.8 704.4 806.9Q711.8 813 711.8 823.8Q711.8 830.9 708.5 836.1Q705.2 841.2 699 844Q692.9 846.7 684.3 846.7H663.1L666.2 843.4V868ZM705.1 868 687.8 843.6H695.5L712.8 868ZM666.2 844 663.1 840.6H684.2Q694.2 840.6 699.5 836.2Q704.7 831.8 704.7 823.8Q704.7 815.7 699.5 811.4Q694.2 807 684.2 807H663.1L666.2 803.5ZM728.7 868V800.8H774.8V807H735.7V861.8H776.2V868ZM735 836.9V830.8H770.6V836.9ZM782.2 868 812.9 800.8H819.9L850.7 868H843.2L814.9 804.9H817.8L789.6 868ZM794.3 850.1 796.4 844.3H835.5L837.6 850.1ZM871.4 868V807H847.7V800.8H902V807H878.4V868ZM913.3 868V800.8H920.3V868ZM960.3 868 930.5 800.8H938.2L966.1 864H961.8L989.9 800.8H997L967.3 868ZM1006.5 868V800.8H1052.6V807H1013.5V861.8H1054V868ZM1012.8 836.9V830.8H1048.4V836.9Z"/></svg>
+        </div>
+        <form method="dialog"><button class="craft-dialog-close" aria-label="Close">&times;</button></form>
+    </dialog>
+
+    <!--The Well logo versions, one per page-->
+    <dialog id="thewell-dialog" class="craft-dialog" aria-label="The Well logo versions">
+        <div class="craft-slides" aria-roledescription="carousel">
+            <figure class="craft-slide bg-well-navy" data-caption="Secondary logo, on navy">
+                <svg viewBox="0 0 520 160" class="w-[70%] h-auto" role="img" aria-label="The Well secondary logo, on navy"><g transform="translate(-20 -20)"><defs>
+  <clipPath id="kpx2"><circle cx="100" cy="100" r="80"/></clipPath>
+  <clipPath id="abpx2"><path d="M14 107.5 C36 97.5 50 93.5 66 94.5 C90 98.5 110 115.5 138 113.5 C158 111.5 170 105.5 188 100.5 L200 -20 L0 -20 Z"/></clipPath>
+  <mask id="jpx2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><line x1="100" y1="100" x2="70.8" y2="-26.7" stroke="#000" stroke-width="5.5"/><line x1="100" y1="100" x2="129.2" y2="-26.7" stroke="#000" stroke-width="5.5"/><path d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#000"/></mask>
+  <mask id="qpx2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/></mask>
+  <mask id="wpx2" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><path d="M14 135 C36 125 50 121 66 122 C90 126 110 143 138 141 C158 139 170 133 188 128" fill="none" stroke="#000" stroke-width="5.5"/><path d="M14 157 C36 147 50 143 66 144 C90 148 110 165 138 163 C158 161 170 155 188 150" fill="none" stroke="#000" stroke-width="5.5"/></mask>
+</defs>
+<g clip-path="url(#abpx2)"><g mask="url(#jpx2)"><path fill-rule="evenodd" d="M20 100 A80 80 0 1 0 180 100 A80 80 0 1 0 20 100 Z M50.6 100 A49.4 49.4 0 1 0 149.4 100 A49.4 49.4 0 1 0 50.6 100 Z" fill="#FBF7EE"/></g><path mask="url(#qpx2)" d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#F2B33D"/></g>
+<g clip-path="url(#kpx2)" mask="url(#wpx2)"><path d="M14 113 C36 103 50 99 66 100 C90 104 110 121 138 119 C158 117 170 111 188 106 L200 200 L0 200 Z" fill="#F2B33D"/></g><g clip-path="url(#abpx2)"><rect x="96.0" y="56.1" width="8" height="80" fill="#FBF7EE"/><rect x="85.2" y="70.4" width="29.7" height="8" fill="#FBF7EE"/></g></g><text x="196" y="94" font-family="Fraunces, Georgia, serif" font-weight="400" font-size="78" textLength="312" lengthAdjust="spacingAndGlyphs" fill="#FBF7EE">The Well</text><text x="199" y="130" font-family="Figtree, system-ui, sans-serif" font-weight="600" font-size="13" textLength="306" lengthAdjust="spacing" fill="#FBF7EE">A COMMUNITY CHURCH</text></svg>
+            </figure>
+            <figure class="craft-slide bg-well-cream" data-caption="Secondary logo, on cream">
+                <svg viewBox="0 0 520 160" class="w-[70%] h-auto" role="img" aria-label="The Well secondary logo, on cream"><g transform="translate(-20 -20)"><defs>
+  <clipPath id="kpx3"><circle cx="100" cy="100" r="80"/></clipPath>
+  <clipPath id="abpx3"><path d="M14 107.5 C36 97.5 50 93.5 66 94.5 C90 98.5 110 115.5 138 113.5 C158 111.5 170 105.5 188 100.5 L200 -20 L0 -20 Z"/></clipPath>
+  <mask id="jpx3" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><line x1="100" y1="100" x2="70.8" y2="-26.7" stroke="#000" stroke-width="5.5"/><line x1="100" y1="100" x2="129.2" y2="-26.7" stroke="#000" stroke-width="5.5"/><path d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#000"/></mask>
+  <mask id="qpx3" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/></mask>
+  <mask id="wpx3" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><path d="M14 135 C36 125 50 121 66 122 C90 126 110 143 138 141 C158 139 170 133 188 128" fill="none" stroke="#000" stroke-width="5.5"/><path d="M14 157 C36 147 50 143 66 144 C90 148 110 165 138 163 C158 161 170 155 188 150" fill="none" stroke="#000" stroke-width="5.5"/></mask>
+</defs>
+<g clip-path="url(#abpx3)"><g mask="url(#jpx3)"><path fill-rule="evenodd" d="M20 100 A80 80 0 1 0 180 100 A80 80 0 1 0 20 100 Z M50.6 100 A49.4 49.4 0 1 0 149.4 100 A49.4 49.4 0 1 0 50.6 100 Z" fill="#1A3246"/></g><path mask="url(#qpx3)" d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#F2B33D"/></g>
+<g clip-path="url(#kpx3)" mask="url(#wpx3)"><path d="M14 113 C36 103 50 99 66 100 C90 104 110 121 138 119 C158 117 170 111 188 106 L200 200 L0 200 Z" fill="#F2B33D"/></g><g clip-path="url(#abpx3)"><rect x="96.0" y="56.1" width="8" height="80" fill="#1A3246"/><rect x="85.2" y="70.4" width="29.7" height="8" fill="#1A3246"/></g></g><text x="196" y="94" font-family="Fraunces, Georgia, serif" font-weight="400" font-size="78" textLength="312" lengthAdjust="spacingAndGlyphs" fill="#1A3246">The Well</text><text x="199" y="130" font-family="Figtree, system-ui, sans-serif" font-weight="600" font-size="13" textLength="306" lengthAdjust="spacing" fill="#1A3246">A COMMUNITY CHURCH</text></svg>
+            </figure>
+            <figure class="craft-slide bg-well-cream" data-caption="Primary logo, on cream">
+                <svg viewBox="0 0 320 280" class="w-[42%] h-auto" role="img" aria-label="The Well primary logo, on cream"><g transform="translate(60 -20)"><defs>
+  <clipPath id="kpx4"><circle cx="100" cy="100" r="80"/></clipPath>
+  <clipPath id="abpx4"><path d="M14 107.5 C36 97.5 50 93.5 66 94.5 C90 98.5 110 115.5 138 113.5 C158 111.5 170 105.5 188 100.5 L200 -20 L0 -20 Z"/></clipPath>
+  <mask id="jpx4" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><line x1="100" y1="100" x2="70.8" y2="-26.7" stroke="#000" stroke-width="5.5"/><line x1="100" y1="100" x2="129.2" y2="-26.7" stroke="#000" stroke-width="5.5"/><path d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#000"/></mask>
+  <mask id="qpx4" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/></mask>
+  <mask id="wpx4" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><path d="M14 135 C36 125 50 121 66 122 C90 126 110 143 138 141 C158 139 170 133 188 128" fill="none" stroke="#000" stroke-width="5.5"/><path d="M14 157 C36 147 50 143 66 144 C90 148 110 165 138 163 C158 161 170 155 188 150" fill="none" stroke="#000" stroke-width="5.5"/></mask>
+</defs>
+<g clip-path="url(#abpx4)"><g mask="url(#jpx4)"><path fill-rule="evenodd" d="M20 100 A80 80 0 1 0 180 100 A80 80 0 1 0 20 100 Z M50.6 100 A49.4 49.4 0 1 0 149.4 100 A49.4 49.4 0 1 0 50.6 100 Z" fill="#1A3246"/></g><path mask="url(#qpx4)" d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#F2B33D"/></g>
+<g clip-path="url(#kpx4)" mask="url(#wpx4)"><path d="M14 113 C36 103 50 99 66 100 C90 104 110 121 138 119 C158 117 170 111 188 106 L200 200 L0 200 Z" fill="#F2B33D"/></g><g clip-path="url(#abpx4)"><rect x="96.0" y="56.1" width="8" height="80" fill="#1A3246"/><rect x="85.2" y="70.4" width="29.7" height="8" fill="#1A3246"/></g></g><text x="160" y="232" font-family="Fraunces, Georgia, serif" font-weight="400" font-size="64" text-anchor="middle" fill="#1A3246">The Well</text><text x="162" y="266" font-family="Figtree, system-ui, sans-serif" font-weight="600" font-size="12.8" letter-spacing="4.1" text-anchor="middle" fill="#1A3246">A COMMUNITY CHURCH</text></svg>
+            </figure>
+            <figure class="craft-slide bg-well-navy" data-caption="Primary logo, on navy">
+                <svg viewBox="0 0 320 280" class="w-[42%] h-auto" role="img" aria-label="The Well primary logo, on navy"><g transform="translate(60 -20)"><defs>
+  <clipPath id="kpx5"><circle cx="100" cy="100" r="80"/></clipPath>
+  <clipPath id="abpx5"><path d="M14 107.5 C36 97.5 50 93.5 66 94.5 C90 98.5 110 115.5 138 113.5 C158 111.5 170 105.5 188 100.5 L200 -20 L0 -20 Z"/></clipPath>
+  <mask id="jpx5" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><line x1="100" y1="100" x2="70.8" y2="-26.7" stroke="#000" stroke-width="5.5"/><line x1="100" y1="100" x2="129.2" y2="-26.7" stroke="#000" stroke-width="5.5"/><path d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#000"/></mask>
+  <mask id="qpx5" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/></mask>
+  <mask id="wpx5" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><path d="M14 135 C36 125 50 121 66 122 C90 126 110 143 138 141 C158 139 170 133 188 128" fill="none" stroke="#000" stroke-width="5.5"/><path d="M14 157 C36 147 50 143 66 144 C90 148 110 165 138 163 C158 161 170 155 188 150" fill="none" stroke="#000" stroke-width="5.5"/></mask>
+</defs>
+<g clip-path="url(#abpx5)"><g mask="url(#jpx5)"><path fill-rule="evenodd" d="M20 100 A80 80 0 1 0 180 100 A80 80 0 1 0 20 100 Z M50.6 100 A49.4 49.4 0 1 0 149.4 100 A49.4 49.4 0 1 0 50.6 100 Z" fill="#FBF7EE"/></g><path mask="url(#qpx5)" d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#F2B33D"/></g>
+<g clip-path="url(#kpx5)" mask="url(#wpx5)"><path d="M14 113 C36 103 50 99 66 100 C90 104 110 121 138 119 C158 117 170 111 188 106 L200 200 L0 200 Z" fill="#F2B33D"/></g><g clip-path="url(#abpx5)"><rect x="96.0" y="56.1" width="8" height="80" fill="#FBF7EE"/><rect x="85.2" y="70.4" width="29.7" height="8" fill="#FBF7EE"/></g></g><text x="160" y="232" font-family="Fraunces, Georgia, serif" font-weight="400" font-size="64" text-anchor="middle" fill="#FBF7EE">The Well</text><text x="162" y="266" font-family="Figtree, system-ui, sans-serif" font-weight="600" font-size="12.8" letter-spacing="4.1" text-anchor="middle" fill="#FBF7EE">A COMMUNITY CHURCH</text></svg>
+            </figure>
+            <figure class="craft-slide bg-well-cream" data-caption="Logo mark, on cream">
+                <svg viewBox="20 20 160 160" class="w-[34%] h-auto" role="img" aria-label="The Well logo mark, on cream"><g><defs>
+  <clipPath id="kpx6"><circle cx="100" cy="100" r="80"/></clipPath>
+  <clipPath id="abpx6"><path d="M14 107.5 C36 97.5 50 93.5 66 94.5 C90 98.5 110 115.5 138 113.5 C158 111.5 170 105.5 188 100.5 L200 -20 L0 -20 Z"/></clipPath>
+  <mask id="jpx6" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><line x1="100" y1="100" x2="70.8" y2="-26.7" stroke="#000" stroke-width="5.5"/><line x1="100" y1="100" x2="129.2" y2="-26.7" stroke="#000" stroke-width="5.5"/><path d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#000"/></mask>
+  <mask id="qpx6" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/></mask>
+  <mask id="wpx6" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><path d="M14 135 C36 125 50 121 66 122 C90 126 110 143 138 141 C158 139 170 133 188 128" fill="none" stroke="#000" stroke-width="5.5"/><path d="M14 157 C36 147 50 143 66 144 C90 148 110 165 138 163 C158 161 170 155 188 150" fill="none" stroke="#000" stroke-width="5.5"/></mask>
+</defs>
+<g clip-path="url(#abpx6)"><g mask="url(#jpx6)"><path fill-rule="evenodd" d="M20 100 A80 80 0 1 0 180 100 A80 80 0 1 0 20 100 Z M50.6 100 A49.4 49.4 0 1 0 149.4 100 A49.4 49.4 0 1 0 50.6 100 Z" fill="#1A3246"/></g><path mask="url(#qpx6)" d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#F2B33D"/></g>
+<g clip-path="url(#kpx6)" mask="url(#wpx6)"><path d="M14 113 C36 103 50 99 66 100 C90 104 110 121 138 119 C158 117 170 111 188 106 L200 200 L0 200 Z" fill="#F2B33D"/></g><g clip-path="url(#abpx6)"><rect x="96.0" y="56.1" width="8" height="80" fill="#1A3246"/><rect x="85.2" y="70.4" width="29.7" height="8" fill="#1A3246"/></g></g></svg>
+            </figure>
+            <figure class="craft-slide bg-well-navy" data-caption="Logo mark, on navy">
+                <svg viewBox="20 20 160 160" class="w-[34%] h-auto" role="img" aria-label="The Well logo mark, on navy"><g><defs>
+  <clipPath id="kpx7"><circle cx="100" cy="100" r="80"/></clipPath>
+  <clipPath id="abpx7"><path d="M14 107.5 C36 97.5 50 93.5 66 94.5 C90 98.5 110 115.5 138 113.5 C158 111.5 170 105.5 188 100.5 L200 -20 L0 -20 Z"/></clipPath>
+  <mask id="jpx7" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><line x1="100" y1="100" x2="70.8" y2="-26.7" stroke="#000" stroke-width="5.5"/><line x1="100" y1="100" x2="129.2" y2="-26.7" stroke="#000" stroke-width="5.5"/><path d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#000"/></mask>
+  <mask id="qpx7" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/></mask>
+  <mask id="wpx7" maskUnits="userSpaceOnUse" x="-20" y="-20" width="240" height="240"><rect x="-20" y="-20" width="240" height="240" fill="#fff"/><path d="M14 135 C36 125 50 121 66 122 C90 126 110 143 138 141 C158 139 170 133 188 128" fill="none" stroke="#000" stroke-width="5.5"/><path d="M14 157 C36 147 50 143 66 144 C90 148 110 165 138 163 C158 161 170 155 188 150" fill="none" stroke="#000" stroke-width="5.5"/></mask>
+</defs>
+<g clip-path="url(#abpx7)"><g mask="url(#jpx7)"><path fill-rule="evenodd" d="M20 100 A80 80 0 1 0 180 100 A80 80 0 1 0 20 100 Z M50.6 100 A49.4 49.4 0 1 0 149.4 100 A49.4 49.4 0 1 0 50.6 100 Z" fill="#FBF7EE"/></g><path mask="url(#qpx7)" d="M82.00 22.05 A80 80 0 0 1 118.00 22.05 L111.12 51.82 A49.44 49.44 0 0 0 88.88 51.82 Z" fill="#F2B33D"/></g>
+<g clip-path="url(#kpx7)" mask="url(#wpx7)"><path d="M14 113 C36 103 50 99 66 100 C90 104 110 121 138 119 C158 117 170 111 188 106 L200 200 L0 200 Z" fill="#F2B33D"/></g><g clip-path="url(#abpx7)"><rect x="96.0" y="56.1" width="8" height="80" fill="#FBF7EE"/><rect x="85.2" y="70.4" width="29.7" height="8" fill="#FBF7EE"/></g></g></svg>
+            </figure>
+        </div>
+        <form method="dialog"><button class="craft-dialog-close" aria-label="Close">&times;</button></form>
+    </dialog>
+
+    <!--Asia Recruitment Nepal brochure, shown large-->
+    <dialog id="arn-dialog" class="craft-dialog" aria-label="Asia Recruitment Nepal brochure">
+        <div class="craft-dialog-stage craft-dialog-photo">
+            <img src="assets/craft/arn/brochure-mockup.webp" alt="Asia Recruitment Nepal brochure printed: the cover and the first inside pages" width="1536" height="1024" loading="lazy" />
+        </div>
+        <form method="dialog"><button class="craft-dialog-close" aria-label="Close">&times;</button></form>
+    </dialog>
+
+    <!--Instrumental Series illustrations, one per page-->
+    <dialog id="illustrations-dialog" class="craft-dialog" aria-label="Instrumental Series illustrations">
+        <div class="craft-slides" aria-roledescription="carousel">
+            <figure class="craft-slide bg-wildfire-bg" data-caption="neighbours on facing balconies at sunrise, one reading, one holding a mug">
+                <img src="assets/craft/Illustrations/first-1.webp" alt="Illustration of neighbours on facing balconies at sunrise, one reading, one holding a mug" width="1600" height="1180" loading="lazy" class="craft-slide-photo" />
+            </figure>
+            <figure class="craft-slide bg-wildfire-bg" data-caption="A couple walking under an umbrella by a lake in the rain">
+                <img src="assets/craft/Illustrations/first-2.webp" alt="Illustration of a couple walking under an umbrella by a lake in the rain" width="1600" height="897" loading="lazy" class="craft-slide-photo" />
+            </figure>
+            <figure class="craft-slide bg-wildfire-bg" data-caption="A couple talking at a table in a coffee shop">
+                <img src="assets/craft/Illustrations/second.webp" alt="Illustration of a couple talking at a table in a coffee shop" width="1600" height="900" loading="lazy" class="craft-slide-photo" />
+            </figure>
+            <figure class="craft-slide bg-wildfire-bg" data-caption="A pianist performing on a stage under spotlights">
+                <img src="assets/craft/Illustrations/the-reason.webp" alt="Illustration of a pianist performing on a stage under spotlights" width="1600" height="900" loading="lazy" class="craft-slide-photo" />
+            </figure>
+        </div>
+        <form method="dialog"><button class="craft-dialog-close" aria-label="Close">&times;</button></form>
+    </dialog>
 
     <!--Email me-->
     <section id="connect" class="bg-neutral-900 text-accent-cream py-16 mt-0 scroll-mt-24">
@@ -210,6 +290,28 @@
     <script>feather.replace()</script>
     <script>
         (function () {
+            document.querySelectorAll('.craft-slides').forEach(function (wrap) {
+                var slides = wrap.querySelectorAll('.craft-slide'), d = wrap.closest('dialog'), i = 0;
+                if (slides.length < 2) return;
+                var bar = document.createElement('div'); bar.className = 'craft-pager';
+                bar.innerHTML = '<button type="button" class="craft-pager-btn" aria-label="Previous">&larr;</button><p class="craft-pager-cap" aria-live="polite"></p><button type="button" class="craft-pager-btn" aria-label="Next">&rarr;</button>';
+                wrap.after(bar);
+                var cap = bar.querySelector('.craft-pager-cap'), btns = bar.querySelectorAll('button');
+                d.goTo = function (n) {
+                    i = (n + slides.length) % slides.length;
+                    slides.forEach(function (sl, k) { sl.hidden = k !== i; });
+                    cap.innerHTML = '<span>' + (i + 1) + ' / ' + slides.length + '</span> ' + slides[i].dataset.caption;
+                };
+                btns[0].addEventListener('click', function () { d.goTo(i - 1); });
+                btns[1].addEventListener('click', function () { d.goTo(i + 1); });
+                d.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') d.goTo(i - 1); if (e.key === 'ArrowRight') d.goTo(i + 1); });
+                d.goTo(0);
+            });
+            document.querySelectorAll('[data-open]').forEach(function (btn) {
+                var d = document.getElementById(btn.dataset.open);
+                btn.addEventListener('click', function () { if (d.goTo) d.goTo(0); d.showModal(); });
+                d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+            });
             var buttons = document.querySelectorAll('.craft-filter-btn');
             var cards = document.querySelectorAll('#craft-grid .craft-card');
             buttons.forEach(function (btn) {

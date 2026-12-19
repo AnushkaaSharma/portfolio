@@ -254,6 +254,28 @@ section:hover .animate-marquee {
 .craft-filter-btn:focus-visible { outline: 2px solid #333333; outline-offset: 3px; }
 .craft-card[hidden] { display: none; }
 
+/* Craft lightbox (CSS Labs logo) */
+.craft-dialog { padding: 0; border: 0; border-radius: 10px; background: transparent; width: min(90vw, 720px); max-width: none; overflow: visible; }
+.craft-dialog::backdrop { background: rgba(20, 20, 20, .72); }
+.craft-dialog-stage { aspect-ratio: 4 / 3; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.craft-dialog-stage img { width: 62%; height: auto; image-rendering: pixelated; filter: drop-shadow(0 20px 25px rgba(0,0,0,.1)); }
+.craft-dialog-photo { aspect-ratio: auto; overflow: hidden; }
+.craft-dialog-photo img { width: 100%; image-rendering: auto; filter: none; }
+.craft-dialog-gallery { aspect-ratio: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; max-height: 85vh; overflow-y: auto; align-items: start; }
+.craft-dialog-gallery img { width: 100%; image-rendering: auto; filter: none; border-radius: 4px; }
+.craft-slides { position: relative; border-radius: 10px; overflow: hidden; }
+.craft-slide { margin: 0; aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; }
+.craft-slide[hidden] { display: none; }
+.craft-slide-photo { width: 100%; height: 100%; object-fit: contain; }
+.craft-pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; color: #FAF5EE; }
+.craft-pager-cap { margin: 0; flex: 1; text-align: center; font-size: 14px; line-height: 20px; }
+.craft-pager-cap span { font-weight: 700; margin-right: 8px; opacity: .7; }
+.craft-pager-btn { width: 44px; height: 44px; flex: none; border-radius: 9999px; background: #FAF5EE; color: #333333; font-size: 20px; line-height: 1; transition: background .2s; }
+.craft-pager-btn:hover { background: #ECECEC; }
+.craft-pager-btn:focus-visible { outline: 2px solid #FAF5EE; outline-offset: 3px; }
+.craft-dialog-close { position: absolute; top: -14px; right: -14px; width: 44px; height: 44px; border-radius: 9999px; background: #FAF5EE; color: #333333; font-size: 26px; line-height: 1; box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+.craft-dialog-close:focus-visible { outline: 2px solid #FAF5EE; outline-offset: 3px; }
+
 /* Craft grid: image-only cards, the whole shot zooms slightly on hover */
 .craft-card {
 	position: relative;
