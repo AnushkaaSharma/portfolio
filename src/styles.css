@@ -329,3 +329,11 @@ section:hover .animate-marquee {
 @media (prefers-reduced-motion: no-preference) {
 	html { scroll-behavior: smooth; }
 }
+
+/* Case study: extra screens behind a toggle */
+.more-screens > summary { display: block; width: max-content; margin: 0 auto; padding: 12px 24px; border: 1px solid #2F80ED; border-radius: 9999px; color: #1F66C7; cursor: pointer; list-style: none; }
+.more-screens > summary::-webkit-details-marker { display: none; }
+.more-screens > summary::after { content: " +"; }
+.more-screens[open] > summary::after { content: " \2212"; }
+.more-screens > summary:hover { background: #ECF4FD; }
+.more-screens > summary:focus-visible { outline: 2px solid #2F80ED; outline-offset: 3px; }

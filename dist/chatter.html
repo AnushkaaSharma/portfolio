@@ -105,12 +105,10 @@
                         Overview
                     </h6>
                     <p class="text-p font-light">
-                        Chatter is a B2B SaaS customer-engagement platform. Businesses install an
-                        embeddable widget on their site with a JS snippet; their agents log into a
-                        web panel to triage conversations, manage contacts, run email/SMS campaigns,
-                        and track tasks. The product is multi-tenant, one panel manages
-                        unlimited apps for different sites, and sits on a GraphQL and REST
-                        API surface, with end-to-end encrypted message payloads (JWE).
+                        Chatter is a B2B SaaS product for customer support. A business adds a chat
+                        widget to its website, and its team answers every message, from every
+                        channel, in one shared workspace. The same workspace holds customer
+                        profiles, email and SMS campaigns, and task boards.
                     </p>
                 </div>
                 <div>
@@ -151,37 +149,79 @@
             </p>
         </section>
 
-        <!--Anatomy of the product-->
-        <section class="my-24 lg:max-w-4xl mx-4 lg:mx-auto">
-            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
-            <h6 class="text-p font-semibold pb-4">Anatomy of the product</h6>
-            <p class="text-p font-light">
-                Chatter is three surfaces stitched together. Each one targets a different audience,
-                and the design work spans all three.
-            </p>
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-8">
-                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
-                    <p class="text-chatter-500 font-semibold">Embeddable widget</p>
-                    <p class="font-light pt-2">
-                        A JS snippet drops into any host site. End customers chat through it,
-                        anonymous or signed in, with FAQ, knowledge-base lookup, and
-                        live-agent escalation built in.
-                    </p>
+        <!--The solution-->
+        <section class="my-24 mx-4 lg:max-w-6xl lg:mx-auto">
+            <div class="lg:max-w-4xl lg:mx-auto">
+                <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
+                <h6 class="text-p font-semibold pb-4">The answer: one inbox for every channel</h6>
+                <p class="text-p font-light">
+                    Every message lands in the same list. The agent picks a conversation, sees who the
+                    customer is on the right, and replies without leaving the screen. They can assign it,
+                    tag it, turn it into a ticket, or bring in a teammate from the same place.
+                </p>
+            </div>
+            <img loading="lazy" class="mt-8 w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-internal.jpg" alt="Team inbox: message list, open conversation and customer profile side by side" />
+        </section>
+
+        <!--Key decisions-->
+        <section class="my-24 mx-4 lg:max-w-6xl lg:mx-auto">
+            <div class="lg:max-w-4xl lg:mx-auto">
+                <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
+                <h6 class="text-p font-semibold">Three decisions that shaped the product</h6>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mt-16">
+                <div class="">
+                    <p class="text-h6 font-semibold text-chatter-500">Support first, sales later</p>
+                    <p class="text-p font-light pt-3">Campaigns and pipelines are easier to demo, but the daily pain was missed messages. Contact history, segments and campaigns are all built from conversation data, so connecting channels to one inbox had to come first.</p>
                 </div>
-                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
-                    <p class="text-chatter-500 font-semibold">Web admin panel</p>
-                    <p class="font-light pt-2">
-                        The agent workspace. Shared inbox, conversation routing, contact records,
-                        marketing campaigns, sales pipeline, task boards, the operational
-                        heart of the product.
-                    </p>
+                <div class=""><img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-1.jpg" alt="Channels screen for connecting messaging apps to the inbox" /></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mt-16">
+                <div class="lg:order-2">
+                    <p class="text-h6 font-semibold text-chatter-500">The customer sits beside the chat</p>
+                    <p class="text-p font-light pt-3">Instead of a separate contacts page agents would have to open, the customer’s profile, tags and conversation details sit next to every thread. The agent answers with full context and never leaves the conversation.</p>
                 </div>
-                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
-                    <p class="text-chatter-500 font-semibold">API surface</p>
-                    <p class="font-light pt-2">
-                        GraphQL and REST endpoints with JWE-encrypted payloads. Multi-tenant by
-                        design, one panel manages unlimited apps for unlimited sites.
-                    </p>
+                <div class="lg:order-1"><div class="overflow-hidden rounded drop-shadow-lg aspect-[4/3]"><img loading="lazy" class="h-full w-full object-cover object-right" src="./assets/chatter/inbox-conversation.jpg" alt="Customer profile, contact details and tags beside an open conversation" /></div></div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mt-16">
+                <div class="">
+                    <p class="text-h6 font-semibold text-chatter-500">One board, not two products</p>
+                    <p class="text-p font-light pt-3">Sales pipelines and ops task lists looked like two features. In a small business they’re run by the same person. One board handles both, so the owner learns one tool, and any conversation can become a card.</p>
+                </div>
+                <div class=""><img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/boards-active.jpg" alt="Board with cards moving through stages" /></div>
+            </div>
+        </section>
+
+        <!--Rest of the product-->
+        <section class="my-24 mx-4 lg:max-w-6xl lg:mx-auto">
+            <div class="lg:max-w-4xl lg:mx-auto">
+                <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
+                <h6 class="text-p font-semibold">Around the inbox</h6>
+                <p class="text-p font-light pt-3">
+                    The widget is what customers see on the business's website. It can open on FAQs or go
+                    straight to an agent, and its colour changes to match the site.
+                </p>
+                <div class="grid grid-cols-3 gap-6 mt-8 items-start">
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/widget-chat.png" alt="Chat widget, main state" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/widget-conversation.png" alt="Chat widget, active conversation" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/Chat FAQ.png" alt="Chat widget, FAQ version" />
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 mt-16">
+                <div>
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/kb-support.jpg" alt="Knowledge base with articles and tutorials" />
+                    <p class="text-p font-semibold pt-5">Knowledge base</p>
+                    <p class="text-p font-light pt-1">Articles and FAQs the team writes once, so customers can help themselves.</p>
+                </div>
+                <div>
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customers.jpg" alt="Customer list with filters and tags" />
+                    <p class="text-p font-semibold pt-5">Contacts</p>
+                    <p class="text-p font-light pt-1">Visitors, customers and companies in one table, with tags and filters.</p>
+                </div>
+                <div>
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/marketing-analytics.jpg" alt="Clicks by day and by channel" />
+                    <p class="text-p font-semibold pt-5">Analytics</p>
+                    <p class="text-p font-light pt-1">How campaigns perform on Messenger, SMS and email.</p>
                 </div>
             </div>
         </section>
@@ -244,40 +284,6 @@
             </div>
         </section>
 
-        <!--Key decisions-->
-        <section class="my-24 lg:max-w-4xl mx-4 lg:mx-auto">
-            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
-            <h6 class="text-p font-semibold pb-4">Three decisions that shaped the product</h6>
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-4">
-                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
-                    <p class="text-chatter-500 font-semibold">Support first, sales later</p>
-                    <p class="font-light pt-2">
-                        Campaigns and pipelines are easier to demo, but the daily pain was missed
-                        messages. Every later feature (contact history, segments, campaigns) is
-                        built from conversation data, so the inbox had to exist before anything
-                        else could.
-                    </p>
-                </div>
-                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
-                    <p class="text-chatter-500 font-semibold">The customer sits beside the chat</p>
-                    <p class="font-light pt-2">
-                        Instead of a separate contacts page agents would have to open, the
-                        customer's profile, tags and past conversations sit in a rail next to every
-                        thread. The agent answers with full context and never leaves the
-                        conversation.
-                    </p>
-                </div>
-                <div class="text-p px-4 py-5 border border-neutral-400 rounded-lg">
-                    <p class="text-chatter-500 font-semibold">One board, not two products</p>
-                    <p class="font-light pt-2">
-                        Sales pipelines and ops task lists looked like two features. In a small
-                        business they're run by the same person. One board surface handles both,
-                        so the owner learns one tool, and any conversation can become a card.
-                    </p>
-                </div>
-            </div>
-        </section>
-
         <!--IA-->
         <section class="my-24 lg:max-w-4xl lg:mx-auto mx-4">
             <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
@@ -295,8 +301,12 @@
             </div>
         </section>
 
-        <!--Marketing Site / Landing Page-->
+        <!--More screens-->
         <section class="my-24 lg:max-w-4xl lg:mx-auto mx-4">
+            <details class="more-screens">
+                <summary class="text-p font-semibold">See more screens</summary>
+<!--Marketing Site / Landing Page-->
+        <div class="my-16">
             <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
             <h6 class="text-p font-semibold">
                 The marketing surface
@@ -308,22 +318,28 @@
                 proof, pricing, get-started.
             </p>
             <div class="mt-6">
-                <img class="w-full drop-shadow-xl rounded-lg" src="./assets/chatter/landing-1440.jpg" alt="Chatter landing page, services, testimonials, pricing tiers" />
+                <img loading="lazy" class="w-full drop-shadow-xl rounded-lg" src="./assets/chatter/landing-1440.jpg" alt="Chatter landing page, services, testimonials, pricing tiers" />
                 <p class="text-sm font-light text-neutral-700 pt-2 text-center">Landing page (1440px), services, social proof, pricing.</p>
             </div>
-        </section>
+        </div>
 
-        <!--Final Screens-->
-        <section class="my-24 lg:max-w-4xl lg:mx-auto mx-4">
-            <hr class="w-10 mb-1 h-1 left-0 top-3 bg-chatter-500">
-            <h6 class="text-p font-semibold">
-                Designs by phase
-            </h6>
-            <p class="text-p font-light pt-3">
-                Below are the designs grouped by the same four phases the build was scoped into.
-                Each block opens with the user problem the screens were resolving, then shows the
-                designs that answered back.
-            </p>
+        <!--Phase 1: Support, Team inbox-->
+            <div class="my-16">
+                <p class="text-chatter-500 font-semibold">Phase 1, Team inbox</p>
+                <p class="font-light pt-1">
+                    The core of the product: a shared inbox where every channel lands. Agents see
+                    the conversation list, the active thread, and the customer's right-rail profile
+                    side-by-side, with mark-as-ticket, assignment, tags, and call escalation
+                    inline. Internal team chat hangs off the same shell.
+                </p>
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-conversation.jpg" alt="Team inbox, active conversation with customer right-rail" />
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-empty.jpg" alt="Inbox empty state" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-no-user.jpg" alt="Inbox, anonymous visitor without contact info" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-internal.jpg" alt="Internal team chat, sender view" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-internal-receiver.jpg" alt="Internal team chat, receiver view" />
+                </div>
+            </div>
 
             <!--Onboarding & Auth-->
             <div class="my-16">
@@ -334,12 +350,12 @@
                     decision wide.
                 </p>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-login.jpg" alt="Login screen" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-login-2.jpg" alt="Login screen, alternate variant" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-forgot.jpg" alt="Forgot password screen" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-email.jpg" alt="Email entry for password reset" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-verification.jpg" alt="Verification code entry" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-set-password.jpg" alt="Set new password screen" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-login.jpg" alt="Login screen" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-login-2.jpg" alt="Login screen, alternate variant" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-forgot.jpg" alt="Forgot password screen" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-email.jpg" alt="Email entry for password reset" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-verification.jpg" alt="Verification code entry" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/auth-set-password.jpg" alt="Set new password screen" />
                 </div>
             </div>
 
@@ -352,26 +368,8 @@
                     flow gathers the minimum needed to spin one up.
                 </p>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/org-empty.jpg" alt="Create organization, empty state" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/org-create.jpg" alt="Create organization form" />
-                </div>
-            </div>
-
-            <!--Phase 1: Support, Team inbox-->
-            <div class="my-16">
-                <p class="text-chatter-500 font-semibold">Phase 1, Team inbox</p>
-                <p class="font-light pt-1">
-                    The core of the product: a shared inbox where every channel lands. Agents see
-                    the conversation list, the active thread, and the customer's right-rail profile
-                    side-by-side, with mark-as-ticket, assignment, tags, and call escalation
-                    inline. Internal team chat hangs off the same shell.
-                </p>
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-conversation.jpg" alt="Team inbox, active conversation with customer right-rail" />
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-empty.jpg" alt="Inbox empty state" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-no-user.jpg" alt="Inbox, anonymous visitor without contact info" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-internal.jpg" alt="Internal team chat, sender view" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/inbox-internal-receiver.jpg" alt="Internal team chat, receiver view" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/org-empty.jpg" alt="Create organization, empty state" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/org-create.jpg" alt="Create organization form" />
                 </div>
             </div>
 
@@ -384,10 +382,10 @@
                     account, no engineering required.
                 </p>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-1.jpg" alt="Channels, empty state, integration list" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-2.jpg" alt="Channels, setup variant 2" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-3.jpg" alt="Channels, setup variant 3" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-4.jpg" alt="Channels, setup variant 4" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-1.jpg" alt="Channels, empty state, integration list" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-2.jpg" alt="Channels, setup variant 2" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-3.jpg" alt="Channels, setup variant 3" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/channels-empty-4.jpg" alt="Channels, setup variant 4" />
                 </div>
             </div>
 
@@ -400,8 +398,8 @@
                     inside the embeddable widget as self-serve FAQs, cutting the inbox load
                     before a conversation even starts.
                 </p>
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/kb-support.jpg" alt="Knowledge base, Support landing with articles and tutorials" />
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/kb-faqs.jpg" alt="Knowledge base, FAQs section" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/kb-support.jpg" alt="Knowledge base, Support landing with articles and tutorials" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/kb-faqs.jpg" alt="Knowledge base, FAQs section" />
             </div>
 
             <!--Phase 1: Widget-->
@@ -412,13 +410,13 @@
                     feel native to whatever site it lands on.
                 </p>
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
-                    <img class="drop-shadow-lg rounded" src="./assets/chatter/widget-chat.png" alt="Chat widget, main state" />
-                    <img class="drop-shadow-lg rounded" src="./assets/chatter/widget-conversation.png" alt="Chat widget, active conversation" />
-                    <img class="drop-shadow-lg rounded" src="./assets/chatter/widget-chat-support.png" alt="Chat widget, support flow" />
-                    <img class="drop-shadow-lg rounded" src="./assets/chatter/Chat FAQ.png" alt="Chat widget, FAQ variant" />
-                    <img class="drop-shadow-lg rounded" src="./assets/chatter/Support 2.png" alt="Chat widget, support variant 2" />
-                    <img class="drop-shadow-lg rounded" src="./assets/chatter/Support 3.png" alt="Chat widget, support variant 3" />
-                    <img class="drop-shadow-lg rounded" src="./assets/chatter/Support 4.png" alt="Chat widget, support variant 4" />
+                    <img loading="lazy" class="drop-shadow-lg rounded" src="./assets/chatter/widget-chat.png" alt="Chat widget, main state" />
+                    <img loading="lazy" class="drop-shadow-lg rounded" src="./assets/chatter/widget-conversation.png" alt="Chat widget, active conversation" />
+                    <img loading="lazy" class="drop-shadow-lg rounded" src="./assets/chatter/widget-chat-support.png" alt="Chat widget, support flow" />
+                    <img loading="lazy" class="drop-shadow-lg rounded" src="./assets/chatter/Chat FAQ.png" alt="Chat widget, FAQ variant" />
+                    <img loading="lazy" class="drop-shadow-lg rounded" src="./assets/chatter/Support 2.png" alt="Chat widget, support variant 2" />
+                    <img loading="lazy" class="drop-shadow-lg rounded" src="./assets/chatter/Support 3.png" alt="Chat widget, support variant 3" />
+                    <img loading="lazy" class="drop-shadow-lg rounded" src="./assets/chatter/Support 4.png" alt="Chat widget, support variant 4" />
                 </div>
             </div>
 
@@ -431,9 +429,9 @@
                     behaviour, or conversation history. The analytics view shows performance broken
                     down by channel: Messenger, SMS, Email.
                 </p>
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/marketing-engagement.jpg" alt="Customer engagement screen for marketing campaigns" />
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/marketing-analytics.jpg" alt="Marketing analytics, total clicks by day and by channel" />
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/Email-2400.jpg" alt="Email composition screen" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/marketing-engagement.jpg" alt="Customer engagement screen for marketing campaigns" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/marketing-analytics.jpg" alt="Marketing analytics, total clicks by day and by channel" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/Email-2400.jpg" alt="Email composition screen" />
             </div>
 
             <!--Phase 3: Sales, Contacts-->
@@ -446,12 +444,12 @@
 , the audit trail a sales rep needs before picking up the phone.
                 </p>
                 <div class="grid grid-cols-1 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customers.jpg" alt="Contacts, customer list with filters and tags" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customers-select.jpg" alt="Contacts, table multi-select for bulk actions" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customers.jpg" alt="Contacts, customer list with filters and tags" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customers-select.jpg" alt="Contacts, table multi-select for bulk actions" />
                 </div>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-visitors.jpg" alt="Contacts, anonymous visitors view" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-company.jpg" alt="Contacts, companies view" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-visitors.jpg" alt="Contacts, anonymous visitors view" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-company.jpg" alt="Contacts, companies view" />
                 </div>
                 <p class="font-light pt-6 pb-3">
                     The contact detail page anchors everything: personal info, notes, email
@@ -459,12 +457,12 @@
                     without leaving the customer.
                 </p>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-2">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-user-info.jpg" alt="Contact detail, personal info" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-user-edit.jpg" alt="Contact detail, edit mode" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-notes.jpg" alt="Contact detail, notes tab" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customer-email.jpg" alt="Contact detail, email thread" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customer-files.jpg" alt="Contact detail, files tab" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/profile.jpg" alt="Profile screen" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-user-info.jpg" alt="Contact detail, personal info" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-user-edit.jpg" alt="Contact detail, edit mode" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-notes.jpg" alt="Contact detail, notes tab" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customer-email.jpg" alt="Contact detail, email thread" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/contacts-customer-files.jpg" alt="Contact detail, files tab" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/profile.jpg" alt="Profile screen" />
                 </div>
             </div>
 
@@ -477,11 +475,11 @@
                     The same board surface backs both sales pipelines and operational task lists,
                     so a single SMB owner doesn't have to context-switch between two products.
                 </p>
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/boards-empty.jpg" alt="Boards, empty state" />
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/boards-active.jpg" alt="Boards, active pipeline with cards" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/boards-empty.jpg" alt="Boards, empty state" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/boards-active.jpg" alt="Boards, active pipeline with cards" />
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/boards-active-2.jpg" alt="Boards, alternate pipeline view" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/boards-detail.png" alt="Board card detail with comments and attachments" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/boards-active-2.jpg" alt="Boards, alternate pipeline view" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/boards-detail.png" alt="Board card detail with comments and attachments" />
                 </div>
             </div>
 
@@ -493,7 +491,7 @@
                     workspace preferences all sit in one settings surface, structured so
                     admins can find what they need without spelunking through nested menus.
                 </p>
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/settings.jpg" alt="Settings screen" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/settings.jpg" alt="Settings screen" />
             </div>
 
             <!--Billing & Add-ons-->
@@ -505,13 +503,15 @@
                     can opt into without leaving the app. The add-ons store is self-serve with a
                     cart, so an SMB doesn't have to email sales to upgrade.
                 </p>
-                <img class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/billing.jpg" alt="Billing screen with subscription tiers" />
+                <img loading="lazy" class="mt-6 w-full drop-shadow-lg rounded" src="./assets/chatter/billing.jpg" alt="Billing screen with subscription tiers" />
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/addons-store.jpg" alt="Add-ons store" />
-                    <img class="w-full drop-shadow-lg rounded" src="./assets/chatter/addons-cart-empty.jpg" alt="Add-ons cart, empty state" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/addons-store.jpg" alt="Add-ons store" />
+                    <img loading="lazy" class="w-full drop-shadow-lg rounded" src="./assets/chatter/addons-cart-empty.jpg" alt="Add-ons cart, empty state" />
                 </div>
             </div>
+                    </details>
         </section>
+
         <!--UI-->
         <section class="my-24 py-24 bg-chatter-100">
             <div class="lg:max-w-4xl lg:mx-auto mx-4">
