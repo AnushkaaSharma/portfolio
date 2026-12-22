@@ -9,7 +9,7 @@
 	/* lines up with the project list: 24px on phones, its 1280px column on wide screens */
 	--gutter: max(clamp(24px, 4vw, 52px), calc((100vw - 1280px) / 2 + 8px));
 }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; }
 body {
 	margin: 0;
 	background: var(--navy);
@@ -58,6 +58,5 @@ body {
 .btn:hover .btn-arrow { transform: translateY(4px); }
 
 @media (prefers-reduced-motion: reduce) {
-	html { scroll-behavior: auto; }
 	.btn, .btn-arrow { transition: none; }
 }

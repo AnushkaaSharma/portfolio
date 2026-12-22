@@ -2665,6 +2665,14 @@ section:hover .animate-marquee {
   outline-offset: 4px;
 }
 
+/* Links that jump within a page glide there instead of snapping */
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 .hover\:border-neutral-100:hover{
   --tw-border-opacity: 1;
   border-color: rgb(250 250 250 / var(--tw-border-opacity));

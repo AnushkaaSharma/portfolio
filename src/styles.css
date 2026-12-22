@@ -324,3 +324,8 @@ section:hover .animate-marquee {
 /* Site footer: shared by every page */
 .site-footer { background: #2A3F94; color: #F6EBD8; }
 .site-footer :focus-visible { outline: 3px solid #FFD27A; outline-offset: 4px; }
+
+/* Links that jump within a page glide there instead of snapping */
+@media (prefers-reduced-motion: no-preference) {
+	html { scroll-behavior: smooth; }
+}
