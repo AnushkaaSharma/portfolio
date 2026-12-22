@@ -2,178 +2,48 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="main.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <title>Anushka Sharma, Product Designer</title>
+    <meta name="description" content="Anushka Sharma is a product designer in Toronto, Ontario, Canada, turning user research into shipped software across mobile, web, and B2B SaaS." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="  rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="../src/navbar.css" rel="stylesheet" />
-    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
-    <title>Anushka Sharma, Product Designer</title>
-    <meta name="description" content="Anushka Sharma is a product designer in Ontario, Canada, turning user research into shipped software across mobile, web, and B2B SaaS." />
+    <link href="main.css" rel="stylesheet">
+    <link href="landing.css" rel="stylesheet">
+    <link href="contact.css" rel="stylesheet">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="40c35507-fc8d-4646-afbe-b02a3686a571"></script>
     <script defer src="js/analytics.js"></script>
-    <script>try{document.documentElement.classList.add(sessionStorage.getItem('seenLoader')?'no-loader':'is-loading')}catch(e){document.documentElement.classList.add('is-loading')}</script>
-    <script defer src="js/loader.js"></script>
+    <script defer src="js/landing.js"></script>
+    <script defer src="js/contact.js"></script>
 </head>
-<body class="bg-accent-cream text-neutral-900 font-body">
+<body>
 
-    <!--Page loader-->
-    <div id="page-loader" class="page-loader" role="status" aria-label="Loading">
-        <div class="goo" aria-hidden="true"><span class="puddle"></span><span class="g1"></span><span class="g2"></span><span class="g3"></span></div>
-        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="blur" /><feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9" /></filter></svg>
-    </div>
-
-    <!--Navbar-->
-    <header class="bg-accent-cream">
-        <nav class="flex items-center justify-between lg:max-w-7xl lg:mx-auto mx-4 py-6">
-            <div>
-                <a href="index.html" class="text-4xl font-logo text-neutral-900 tracking-tight hover:text-primary-500 transition-colors">A.</a>
+    <!--Hero-->
+    <section id="top" class="hero">
+        <header class="site-header">
+            <a href="index.html" class="site-logo font-logo" aria-label="Anushka Sharma, home">A.</a>
+            <nav aria-label="Main">
+                <a href="#work" class="is-current">Work</a>
+                <a href="craft.html">Craft</a>
+                <a href="about.html">About</a>
+                <a href="assets/AnushkaSharmaResume.pdf">Resume</a>
+            </nav>
+            <a href="#connect" class="site-cta cta-group">Get in touch <span class="cta-arrow" aria-hidden="true">→</span></a>
+        </header>
+        <div class="hero-body">
+            <!--Thread that untangles into "hi"; animated by js/landing.js-->
+            <div class="thread" id="thread">
+                <svg aria-hidden="true" viewBox="0 0 630 440"><path id="thread-line" fill="none" stroke="#FFD27A" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" d="M20 392Q23 389 24 387Q26 386 28 385Q29 383 31 382Q33 380 34 379Q36 378 38 376Q39 375 41 373Q43 372 44 371Q46 369 47 368Q49 366 51 365Q52 363 54 362Q55 360 57 359Q58 357 60 356Q61 354 63 352Q64 351 66 349Q67 348 68 346Q70 344 71 343Q72 341 74 339Q75 337 76 336Q78 334 79 332Q80 331 82 329Q83 327 84 325Q85 324 87 322Q88 320 89 318Q90 317 92 315Q93 313 94 311Q95 309 97 308Q98 306 99 304Q100 302 101 300Q103 299 104 297Q105 295 106 293Q107 291 109 290Q110 288 111 286Q112 284 113 282Q114 281 115 279Q117 277 118 275Q119 273 120 271Q121 269 122 268Q123 266 124 264Q125 262 126 260Q127 258 129 256Q130 254 131 253Q132 251 133 249Q134 247 135 245Q136 243 137 241Q138 239 139 237Q140 235 141 233Q142 231 143 230Q144 228 144 226Q145 224 146 222Q147 220 148 218Q149 216 150 214Q151 212 152 210Q153 208 153 206Q154 204 155 202Q156 200 157 198Q158 196 159 194Q159 192 160 190Q161 188 162 186Q163 184 163 182Q164 180 165 178Q166 176 166 174Q167 172 168 170Q169 168 169 166Q170 164 171 162Q171 160 172 158Q173 156 173 154Q174 151 175 149Q175 147 176 145Q176 143 177 141Q178 139 178 137Q179 135 179 133Q180 131 180 128Q181 126 181 124Q182 122 182 120Q182 118 183 116Q183 114 183 112Q184 109 184 107Q184 105 185 103Q185 101 185 99Q185 97 185 94Q185 92 186 90Q186 88 186 86Q186 84 185 81Q185 79 185 77Q185 75 184 73Q184 71 183 69Q183 67 182 65Q181 62 180 61Q180 59 179 57Q178 55 176 53Q175 51 174 49Q173 48 171 46Q169 45 167 44Q166 43 163 43Q161 43 159 43Q157 44 155 45Q153 46 152 47Q150 48 148 50Q147 51 145 53Q144 55 143 56Q141 58 140 60Q139 62 138 64Q138 66 137 68Q136 70 136 72Q135 74 134 76Q134 78 133 80Q133 83 132 85Q132 87 131 89Q131 91 131 93Q130 95 130 97Q130 100 129 102Q129 104 129 106Q128 108 128 110Q128 112 127 114Q127 117 127 119Q127 121 126 123Q126 125 126 127Q126 129 125 132Q125 134 125 136Q125 138 125 140Q124 142 124 145Q124 147 124 149Q124 151 124 153Q123 155 123 157Q123 160 123 162Q123 164 123 166Q123 168 123 170Q123 173 123 175Q122 177 122 179Q122 181 122 183Q122 186 122 188Q122 190 122 192Q122 194 122 196Q122 198 122 201Q122 203 121 205Q121 207 121 209Q121 211 121 214Q121 216 121 218Q121 220 121 222Q121 224 121 227Q121 229 120 231Q120 233 120 235Q120 237 120 240Q120 242 120 244Q120 246 120 248Q120 250 120 252Q120 255 120 257Q119 259 119 261Q119 263 119 265Q119 268 119 270Q119 272 119 274Q119 276 119 278Q119 281 119 283Q119 285 119 287Q119 289 118 291Q118 294 118 296Q118 298 118 300Q118 302 118 304Q118 306 118 309Q118 311 118 313Q118 315 118 317Q118 319 117 322Q117 324 117 326Q117 328 117 330Q117 332 117 335Q117 337 117 339Q117 341 117 343Q116 345 116 347Q116 350 116 352Q116 354 116 356Q116 358 116 360Q116 363 116 365Q116 367 115 369Q115 371 115 373Q115 376 115 378Q115 380 115 382Q115 384 115 386Q115 388 115 391Q115 393 114 395Q114 397 115 398Q115 398 115 396Q115 394 115 392Q116 390 116 387Q116 385 116 383Q116 381 116 379Q117 377 117 375Q117 372 117 370Q117 368 118 366Q118 364 118 362Q119 360 119 357Q119 355 120 353Q120 351 121 349Q121 347 122 345Q122 343 123 341Q123 338 124 336Q124 334 125 332Q126 330 126 328Q127 326 127 324Q128 322 129 320Q129 318 130 316Q131 314 131 312Q132 310 133 307Q133 305 134 303Q135 301 136 299Q136 297 137 295Q138 293 139 291Q139 289 140 287Q141 285 142 283Q143 281 144 279Q145 278 146 276Q147 274 148 272Q149 270 150 268Q152 266 153 265Q154 263 156 261Q157 260 158 258Q160 256 161 255Q163 253 164 252Q166 250 167 249Q169 247 171 246Q172 245 174 243Q176 242 178 241Q179 239 181 238Q183 237 185 236Q187 235 189 234Q191 233 193 232Q195 232 197 231Q199 231 201 231Q203 231 205 231Q208 232 210 232Q212 233 214 234Q216 235 217 236Q219 237 221 239Q223 240 224 241Q226 243 227 244Q229 246 230 248Q231 249 232 251Q234 253 234 255Q235 257 236 259Q237 261 237 263Q238 265 238 267Q238 270 239 272Q239 274 239 276Q240 278 240 280Q240 282 240 285Q241 287 241 289Q241 291 241 293Q241 295 241 298Q242 300 242 302Q242 304 242 306Q242 308 242 310Q242 313 241 315Q241 317 241 319Q241 321 241 323Q240 326 240 328Q240 330 240 332Q240 334 239 336Q239 338 239 341Q239 343 239 345Q239 347 240 349Q240 351 240 354Q240 356 240 358Q241 360 241 362Q241 364 242 366Q242 369 242 371Q243 373 243 375Q244 377 244 379Q245 381 246 383Q246 385 247 387Q248 389 249 391Q251 393 252 394Q254 395 256 396Q258 398 260 398Q262 399 264 399Q266 400 268 400Q270 400 272 400Q275 400 277 400Q279 399 281 399Q283 398 285 398Q287 397 289 396Q291 395 293 393Q294 392 296 391Q298 389 299 388Q301 387 302 385Q304 383 305 382Q307 380 308 379Q310 377 311 375Q312 374 314 372Q315 370 316 368Q318 367 319 365Q320 363 321 361Q323 360 324 358Q325 356 326 354Q328 353 329 351Q330 349 331 347Q332 345 333 344Q334 342 336 340Q337 338 338 336Q339 334 340 332Q341 330 342 328Q343 326 344 324Q345 323 345 321Q346 319 347 317Q348 315 349 313Q350 311 351 309Q352 307 353 305Q354 303 354 301Q355 299 356 297Q357 295 358 293Q359 291 360 289Q361 287 361 285Q362 283 363 281Q364 279 364 277Q365 275 366 273Q367 271 367 269Q368 267 369 265Q369 263 370 261Q371 259 372 257Q372 255 373 253Q374 251 374 248Q375 246 376 244Q377 242 378 240Q378 238 379 239Q380 240 380 242Q380 245 380 247Q380 249 379 251Q379 253 379 255Q379 257 378 260Q378 262 378 264Q378 266 377 268Q377 270 377 272Q376 275 376 277Q376 279 376 281Q375 283 375 285Q375 287 375 290Q374 292 374 294Q374 296 374 298Q373 300 373 303Q373 305 373 307Q373 309 372 311Q372 313 372 315Q371 318 371 320Q371 322 371 324Q370 326 370 328Q370 330 370 333Q370 335 369 337Q369 339 369 341Q369 343 369 346Q369 348 369 350Q370 352 370 354Q370 356 370 358Q371 361 371 363Q371 365 372 367Q372 369 373 371Q373 373 373 375Q374 377 375 380Q375 382 376 384Q377 386 378 388Q379 390 380 391Q381 393 383 395Q384 396 386 397Q388 398 390 399Q392 400 394 401Q396 401 398 401Q400 402 403 402Q405 402 407 401Q409 401 411 401Q413 400 415 400Q417 399 420 399Q422 398 424 397Q426 397 428 396Q430 395 432 394Q433 393 435 392Q437 391 439 390Q441 389 443 387Q444 386 446 385Q448 384 450 383Q452 381 453 380Q455 379 457 378Q459 376 460 375Q462 374 464 372Q466 371 467 370Q469 369 471 367Q473 366 474 365Q476 364 478 363Q480 361 482 360Q483 359 485 358Q487 356 489 355Q491 354 492 353Q494 351 496 350Q498 349 499 348Q501 346 503 345Q504 344 506 343Q508 341 510 340Q511 339 513 337Q515 336 517 335Q519 334 520 332Q522 331 524 330Q526 329 527 328Q529 326 531 325Q533 324 535 323Q537 322 538 321Q540 320 542 319Q544 318 546 317Q548 316 550 315Q552 314 554 313Q556 312 558 312Q560 311 562 310Q564 309 566 309Q568 308 570 307Q572 307 574 306Q576 305 578 305Q581 304 583 303Q585 303 587 302Q589 302 591 301Q593 300 595 300Q597 299 599 299Q601 298 603 297Q605 297 607 296L610 296"/><circle id="thread-dot" cx="392" cy="160" r="15" fill="#FF7F6B"/></svg>
             </div>
-            <div>
-                <ul class="flex space-x-4 sm:space-x-10 text-sm font-medium">
-                    <li><a href="index.html" class="text-neutral-900 font-body text-p font-semibold">Work</a></li>
-                    <li><a href="craft.html" class="text-neutral-700 font-body text-p hover:text-neutral-900 transition-colors">Craft</a></li>
-                    <li><a href="about.html" class="text-neutral-700 font-body text-p hover:text-neutral-900 transition-colors">About</a></li>
-                    <li><a href="assets/AnushkaSharmaResume.pdf" class="text-neutral-700 font-body text-p hover:text-neutral-900 transition-colors">Resume</a></li>
-                </ul>
-            </div>
-            <a href="#connect" class="cta-group group hidden sm:inline-block border border-neutral-900 text-neutral-900 text-p font-semibold tracking-wide py-2 px-5 rounded-full hover:bg-neutral-900 hover:text-accent-cream transition-all duration-300">
-                Get in touch <span class="cta-arrow ml-1">→</span>
-            </a>
-        </nav>
-    </header>
-
-    <!--Hero: editorial split-->
-    <section class="bg-accent-cream">
-        <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-20 lg:py-28 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-
-            <!--Left column-->
-            <div class="order-2 lg:order-1">
-                <p class="text-xs tracking-[0.2em] uppercase text-neutral-700 mb-6">Product Designer · Ontario, Canada</p>
-
-                <h1 class="stagger font-headings font-semibold uppercase leading-[0.95] text-5xl sm:text-6xl lg:text-7xl text-neutral-900 tracking-tight">
-                    <span>A</span><span>n</span><span>u</span><span>s</span><span>h</span><span>k</span><span>a</span>
-                    <br />
-                    <span>S</span><span>h</span><span>a</span><span>r</span><span>m</span><span>a</span>
-                </h1>
-
-                <div class="mt-6 flex items-center gap-3 flex-wrap">
-                    <span class="accent-line"></span>
-                    <p class="text-h6 text-neutral-700">Research <span class="text-primary-500 font-semibold">→</span> Design <span class="text-primary-500 font-semibold">→</span> Production.</p>
-                </div>
-
-                <p class="mt-8 max-w-lg text-p text-neutral-800 font-light leading-relaxed">
-                    I design products that turn user research into shipped software, across mobile, web, and B2B SaaS. Four-plus years end-to-end, from problem framing to production code.
-                </p>
-
-                <div class="mt-10 flex flex-wrap gap-4">
-                    <a href="#work" class="cta-group group inline-flex items-center gap-2 bg-neutral-900 text-accent-cream text-p font-semibold tracking-wide py-3 px-6 rounded-full hover:bg-primary-500 transition-all duration-300">
-                        See work <span class="cta-arrow">→</span>
-                    </a>
-                    <a href="#connect" class="inline-flex items-center gap-2 border border-neutral-400 text-neutral-900 text-p font-semibold tracking-wide py-3 px-6 rounded-full hover:border-neutral-900 transition-all duration-300">
-                        Get in touch
-                    </a>
-                </div>
-            </div>
-
-            <!--Right column: portrait with accent shape-->
-            <div class="order-1 lg:order-2 flex justify-center lg:justify-end">
-                <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 hero-portrait">
-                    <div class="absolute inset-0 rounded-full bg-primary-500 opacity-90"></div>
-                    <div class="absolute inset-3 rounded-full bg-accent-paper border border-neutral-300"></div>
-                    <img src="./assets/profile.jpg" class="absolute inset-4 rounded-full object-cover w-[calc(100%-2rem)] h-[calc(100%-2rem)]" alt="Anushka Sharma" />
+            <div class="hero-text">
+                <h1><span class="hero-intro"><span class="sr-only">Hi, </span>I’m Anushka, a</span> Product Designer</h1>
+                <p class="hero-copy">I specialize in UI/UX and digital product design for websites, mobile apps, B2B SaaS and government applications. I have 3+ years of experience and I’m based in Toronto.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#work">See work <svg class="btn-arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 3v15M5 12l6 6 6-6"/></svg></a>
                 </div>
             </div>
         </div>
-
-        <!--Scroll cue-->
-        <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 pb-10 flex justify-center lg:justify-start">
-            <a href="#work" class="scroll-cue hover:text-neutral-900 transition-colors">
-                <span>Scroll</span>
-                <span class="dot"></span>
-            </a>
-        </div>
-    </section>
-
-    <!--Intro paragraph-->
-    <section class="bg-accent-cream">
-        <div class="lg:max-w-3xl mx-auto mx-4 px-4 py-16">
-            <p class="text-h6 text-neutral-800 font-light leading-relaxed text-center">
-                I work at the intersection of product, design, and code, going from
-                <span class="text-neutral-900 font-semibold">user research</span> through
-                <span class="text-neutral-900 font-semibold">information architecture</span>,
-                high-fidelity <span class="text-neutral-900 font-semibold">Figma prototypes</span>, and
-                <span class="text-neutral-900 font-semibold">production frontend</span>.
-            </p>
-        </div>
-    </section>
-
-    <!--Ticker-->
-    <section class="bg-neutral-900 overflow-hidden py-5">
-    <div class="flex whitespace-nowrap">
-        <div class="flex items-center animate-marquee shrink-0">
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Product Design
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> User Experience
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> User Interface
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> User Research
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Information Architecture
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Rapid Prototyping
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Design Systems
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Interaction Design
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> MERN
-            </span>
-        </div>
-        <!-- Duplicate copy, aria-hidden since it's decorative repetition -->
-        <div class="flex items-center animate-marquee shrink-0" aria-hidden="true">
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Product Design
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> User Experience
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> User Interface
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> User Research
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Information Architecture
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Rapid Prototyping
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Design Systems
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> Interaction Design
-            </span>
-            <span class="inline-flex items-center text-accent-cream text-p mx-8 tracking-wide">
-                <img src="assets/Icon.png" class="w-6 h-6 mr-2 opacity-80" alt="" /> MERN
-            </span>
-        </div>
-    </div>
     </section>
 
     <!--Projects: asymmetric editorial list-->
@@ -183,51 +53,14 @@
             <!-- <p class="text-sm text-neutral-700 tracking-wide">2021, present</p> -->
         </div>
 
-        <!--Project 01, The Well (thumb left)-->
-        <a href="thewell.html" class="project-row block group">
-            <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
-                <div class="lg:col-span-7 project-thumb relative overflow-hidden rounded-md bg-well-navy aspect-[7/5]">
-                    <div class="absolute left-[7%] top-[10%] w-[80%] rounded-lg bg-white shadow-2xl overflow-hidden">
-                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
-                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
-                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
-                        </div>
-                        <img src="assets/thewell/home-hero.webp" width="1600" height="1000" alt="The Well website home page: Welcome to The Well" class="w-full h-auto" />
-                    </div>
-                    <div class="absolute right-[5%] bottom-[8%] w-[24%] aspect-square rounded-full bg-well-cream shadow-2xl flex items-center justify-center">
-                        <img src="assets/thewell/the-well-mark-full-colour-light.svg" alt="The Well logo mark" class="w-[62%] h-auto" />
-                    </div>
-                </div>
-                <div class="lg:col-span-5">
-                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">01 / Brand &middot; Website &middot; Live</p>
-                    <h3 class="text-h4 font-headings font-semibold text-neutral-900 leading-tight mb-3">
-                        The Well
-                    </h3>
-                    <p class="text-p text-neutral-800 font-light mb-5">
-                        A new identity, brand guidelines and a first website for a renamed community church in Sarnia, Ontario. Designed and built end to end, live since December 2026.
-                    </p>
-                    <ul class="flex flex-wrap gap-2 mb-6" aria-label="Project tags">
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Brand Identity</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Logo</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Web Design</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Next.js</span></li>
-                    </ul>
-                    <span class="view-link text-sm font-semibold tracking-wide text-neutral-900 inline-flex items-center gap-2">
-                        Read case study <span class="cta-arrow">&rarr;</span>
-                    </span>
-                </div>
-            </div>
-        </a>
-
-        <!--Project 02, Chatter (thumb right)-->
+        <!--Project 01, Chatter (thumb left)-->
         <a href="chatter.html" class="project-row block group">
             <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
-                <div class="lg:col-span-7 order-1 lg:order-2 project-thumb overflow-hidden rounded-md bg-chatter-bg">
+                <div class="lg:col-span-7 project-thumb overflow-hidden rounded-md bg-chatter-bg">
                     <img src="assets/chatter/chatterthumbnail.png" alt="Chatter, multi-tenant SaaS messaging platform" class="w-full h-auto" />
                 </div>
-                <div class="lg:col-span-5 order-2 lg:order-1">
-                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">02 / B2B SaaS &middot; Multi-tenant</p>
+                <div class="lg:col-span-5">
+                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">01 / B2B SaaS &middot; Multi-tenant</p>
                     <h3 class="text-h4 font-headings font-semibold text-neutral-900 leading-tight mb-3">
                         Chatter
                     </h3>
@@ -247,69 +80,14 @@
             </div>
         </a>
 
-        <!--Project 03, BC Wildfire (thumb left)-->
-        <a href="wildfire.html" class="project-row block group">
-            <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
-                <div class="lg:col-span-7 project-thumb overflow-hidden rounded-md bg-wildfire-bg flex items-center justify-center gap-6 py-10">
-                    <img src="assets/wildfire/phone-verdict.png" alt="Campfire Verdict home screen with fire-ban verdict and appliance list" class="w-40 lg:w-48" />
-                    <img src="assets/wildfire/phone-status.png" alt="Campfire Verdict status screen explaining why the ban applies" class="w-40 lg:w-48 mt-16" />
-                </div>
-                <div class="lg:col-span-5">
-                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">03 / UX Case Study &middot; Mobile &middot; Civic Safety</p>
-                    <h3 class="text-h4 font-headings font-semibold text-neutral-900 leading-tight mb-3">
-                        Campfire Verdict
-                    </h3>
-                    <p class="text-p text-neutral-800 font-light mb-5">
-                        A decision feature for the BC Wildfire Service app: one plain-worded verdict, "Is a fire safe and legal here, right now?", in under 30 seconds instead of 5+ map steps.
-                    </p>
-                    <ul class="flex flex-wrap gap-2 mb-6" aria-label="Project tags">
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">UX Research</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">App Audit</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Mobile</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Redesign</span></li>
-                    </ul>
-                    <span class="view-link text-sm font-semibold tracking-wide text-neutral-900 inline-flex items-center gap-2">
-                        Read case study <span class="cta-arrow">&rarr;</span>
-                    </span>
-                </div>
-            </div>
-        </a>
-
-        <!--Project 04, Belly Foods (thumb right)-->
-        <a href="belly.html" class="project-row block group">
-            <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
-                <div class="lg:col-span-7 order-1 lg:order-2 project-thumb overflow-hidden rounded-md flex items-center justify-center gap-6 bg-belly-bg">
-                    <img src="assets/belly/belly-cover.png" alt="Belly Foods, food ordering app cover" class="w-full h-auto" />
-                </div>
-                <div class="lg:col-span-5 order-2 lg:order-1">
-                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">04 / Mobile &middot; Two-sided platform</p>
-                    <h3 class="text-h4 font-headings font-semibold text-neutral-900 leading-tight mb-3">
-                        Belly Foods
-                    </h3>
-                    <p class="text-p text-neutral-800 font-light mb-5">
-                        A two-sided food-ordering app for Nepal, designed to give restaurants a fairer, lower-commission alternative to the dominant platform.
-                    </p>
-                    <ul class="flex flex-wrap gap-2 mb-6" aria-label="Project tags">
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Product Design</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Two-sided</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Mobile</span></li>
-                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Brand</span></li>
-                    </ul>
-                    <span class="view-link text-sm font-semibold tracking-wide text-neutral-900 inline-flex items-center gap-2">
-                        Read case study <span class="cta-arrow">&rarr;</span>
-                    </span>
-                </div>
-            </div>
-        </a>
-
-        <!--Project 05, LMC Ward 10 (thumb left)-->
+        <!--Project 02, LMC Ward 10 (thumb right)-->
         <a href="lalitpur.html" class="project-row block group">
             <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
-                <div class="lg:col-span-7 project-thumb overflow-hidden rounded-md flex items-center justify-center gap-6 bg-lalitpur-bg py-10">
+                <div class="lg:col-span-7 order-1 lg:order-2 project-thumb overflow-hidden rounded-md flex items-center justify-center gap-6 bg-lalitpur-bg py-10">
                     <img src="assets/lalitpur/app-login.png" alt="LMC Ward 10 app login screen" class="w-44 lg:w-52 rounded-xl shadow-xl" />
                 </div>
-                <div class="lg:col-span-5">
-                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">05 / Civic &middot; Mobile &middot; Bilingual</p>
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">02 / Civic &middot; Mobile &middot; Bilingual</p>
                     <h3 class="text-h4 font-headings font-semibold text-neutral-900 leading-tight mb-3">
                         LMC Ward 10 Survey App
                     </h3>
@@ -329,7 +107,72 @@
             </div>
         </a>
 
-        <!--Project 06, Stripe checkout theming (thumb right)-->
+        <!--Project 03, The Well (thumb left)-->
+        <a href="thewell.html" class="project-row block group">
+            <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
+                <div class="lg:col-span-7 project-thumb relative overflow-hidden rounded-md bg-well-navy aspect-[7/5]">
+                    <div class="absolute left-[7%] top-[10%] w-[80%] rounded-lg bg-white shadow-2xl overflow-hidden">
+                        <div class="flex gap-1.5 px-3 py-2 border-b border-neutral-300">
+                            <span class="w-2 h-2 rounded-full bg-[#FF5F57]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#FEBC2E]"></span>
+                            <span class="w-2 h-2 rounded-full bg-[#28C840]"></span>
+                        </div>
+                        <img src="assets/thewell/home-hero.webp" width="1600" height="1000" alt="The Well website home page: Welcome to The Well" class="w-full h-auto" />
+                    </div>
+                    <div class="absolute right-[5%] bottom-[8%] w-[24%] aspect-square rounded-full bg-well-cream shadow-2xl flex items-center justify-center">
+                        <img src="assets/thewell/the-well-mark-full-colour-light.svg" alt="The Well logo mark" class="w-[62%] h-auto" />
+                    </div>
+                </div>
+                <div class="lg:col-span-5">
+                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">03 / Brand &middot; Website &middot; Live</p>
+                    <h3 class="text-h4 font-headings font-semibold text-neutral-900 leading-tight mb-3">
+                        The Well
+                    </h3>
+                    <p class="text-p text-neutral-800 font-light mb-5">
+                        A new identity, brand guidelines and a first website for a renamed community church in Sarnia, Ontario. Designed and built end to end, live since December 2026.
+                    </p>
+                    <ul class="flex flex-wrap gap-2 mb-6" aria-label="Project tags">
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Brand Identity</span></li>
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Logo</span></li>
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Web Design</span></li>
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Next.js</span></li>
+                    </ul>
+                    <span class="view-link text-sm font-semibold tracking-wide text-neutral-900 inline-flex items-center gap-2">
+                        Read case study <span class="cta-arrow">&rarr;</span>
+                    </span>
+                </div>
+            </div>
+        </a>
+
+        <!--Project 04, BC Wildfire (thumb right)-->
+        <a href="wildfire.html" class="project-row block group">
+            <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
+                <div class="lg:col-span-7 order-1 lg:order-2 project-thumb overflow-hidden rounded-md bg-wildfire-bg flex items-center justify-center gap-6 py-10">
+                    <img src="assets/wildfire/phone-verdict.png" alt="Campfire Verdict home screen with fire-ban verdict and appliance list" class="w-40 lg:w-48" />
+                    <img src="assets/wildfire/phone-status.png" alt="Campfire Verdict status screen explaining why the ban applies" class="w-40 lg:w-48 mt-16" />
+                </div>
+                <div class="lg:col-span-5 order-2 lg:order-1">
+                    <p class="text-xs tracking-[0.2em] uppercase text-neutral-600 mb-3">04 / UX Case Study &middot; Mobile &middot; Civic Safety</p>
+                    <h3 class="text-h4 font-headings font-semibold text-neutral-900 leading-tight mb-3">
+                        Campfire Verdict
+                    </h3>
+                    <p class="text-p text-neutral-800 font-light mb-5">
+                        A decision feature for the BC Wildfire Service app: one plain-worded verdict, "Is a fire safe and legal here, right now?", in under 30 seconds instead of 5+ map steps.
+                    </p>
+                    <ul class="flex flex-wrap gap-2 mb-6" aria-label="Project tags">
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">UX Research</span></li>
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">App Audit</span></li>
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Mobile</span></li>
+                        <li><span class="inline-flex items-center rounded-full border border-neutral-400 px-3 py-1 text-xs text-neutral-700">Redesign</span></li>
+                    </ul>
+                    <span class="view-link text-sm font-semibold tracking-wide text-neutral-900 inline-flex items-center gap-2">
+                        Read case study <span class="cta-arrow">&rarr;</span>
+                    </span>
+                </div>
+            </div>
+        </a>
+
+        <!--Project 05, Stripe checkout theming (thumb right)-->
         <!-- <a href="stripe.html" class="project-row block group">
             <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-neutral-300">
                 <div class="lg:col-span-7 project-thumb relative overflow-hidden rounded-md bg-stripe-500 aspect-[6/5]">
@@ -367,34 +210,26 @@
         </a>-->
     </section> 
 
-    <!--Email me-->
-    <section id="connect" class="bg-neutral-900 text-accent-cream py-16 mt-0 scroll-mt-24">
-        <div class="lg:max-w-3xl lg:mx-auto mx-4 px-4 text-center">
-            <p class="text-xs tracking-[0.2em] uppercase text-neutral-400 mb-4">Let's work together</p>
-            <h2 class="text-h2 font-headings font-semibold mb-6">Have a project in mind?</h2>
-            <p class="text-h6 font-light text-neutral-300 mb-8">
-                Open to product design roles, contract work, and interesting briefs across mobile, web, and SaaS.
-            </p>
-            <div class="flex flex-wrap justify-center gap-4">
-                <a href="mailto:anushkaadesign@gmail.com" class="cta-group group bg-accent-cream text-neutral-900 text-p font-semibold tracking-wide py-3 px-6 rounded-full hover:bg-primary-500 hover:text-accent-cream transition-all duration-300">
-                    Email <span class="cta-arrow">→</span>
-                </a>
-                <a href="https://www.linkedin.com/in/sanushkaa4/" class="border border-neutral-700 text-accent-cream text-p font-semibold tracking-wide py-3 px-6 rounded-full hover:border-accent-cream transition-all duration-300">
-                    LinkedIn
-                </a>
-                <a href="https://dribbble.com/AnushkaaSharma" class="border border-neutral-700 text-accent-cream text-p font-semibold tracking-wide py-3 px-6 rounded-full hover:border-accent-cream transition-all duration-300">
-                    Dribbble
-                </a>
-                <a href="https://medium.com/@sanushkaa4" class="border border-neutral-700 text-accent-cream text-p font-semibold tracking-wide py-3 px-6 rounded-full hover:border-accent-cream transition-all duration-300">
-                    Medium
-                </a>
-            </div>
+    <!--Contact-->
+    <section id="connect" class="site-contact">
+        <h2>Lobby. Let’s talk.</h2>
+        <p>Open to product design roles, contract work and interesting briefs.</p>
+        <div class="message">
+            <label for="msg">Your message</label>
+            <textarea id="msg" rows="2" placeholder="Tell me about the role or project"></textarea>
+            <a class="message-send" id="send" href="mailto:anushkaadesign@gmail.com?subject=Product%20design%20enquiry">Send as email</a>
+        </div>
+        <div class="contact-links">
+            <a class="contact-email" href="mailto:anushkaadesign@gmail.com">anushkaadesign@gmail.com</a>
+            <a href="https://www.linkedin.com/in/sanushkaa4/">LinkedIn</a>
+            <a href="https://dribbble.com/AnushkaaSharma">Dribbble</a>
+            <a href="https://medium.com/@sanushkaa4">Medium</a>
         </div>
     </section>
 
     <!--Footer-->
-    <footer class="bg-neutral-900 text-accent-cream">
-        <div class="lg:max-w-7xl lg:mx-auto mx-4 px-4 border-t border-neutral-800 py-6 flex flex-col lg:flex-row lg:justify-between items-center gap-3">
+    <footer class="site-footer">
+        <div class="lg:max-w-7xl lg:mx-auto mx-4 px-2 py-6 flex flex-col lg:flex-row lg:justify-between items-center gap-3">
             <p class="text-sm font-light">Designed &amp; built by Anushka Sharma.</p>
             <div class="flex flex-row">
                 <a href="mailto:anushkaadesign@gmail.com" class="mx-2"><img class="w-6 h-6 invert opacity-80 hover:opacity-100 transition" src="./assets/email.png" alt="Email" /></a>
@@ -405,6 +240,5 @@
         </div>
     </footer>
 
-    <script>feather.replace()</script>
 </body>
 </html>

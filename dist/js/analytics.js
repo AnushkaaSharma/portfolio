@@ -6,6 +6,7 @@ const projectNames = {
   'chatter.html': 'Chatter',
   'lalitpur.html': 'LMC Ward 10',
   'stripe.html': 'Stripe',
+  'thewell.html': 'The Well',
 };
 
 function eventFor(link) {
